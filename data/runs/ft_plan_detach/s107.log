@@ -1,0 +1,57 @@
+17:32:49 | INFO  | __init__.py | JAX version 0.6.2 available.
+17:32:52 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+objc[68494]: Class SDL_RumbleMotor is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0d40) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac49c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDL_RumbleContext is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0d90) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4a18). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDLApplication is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0890) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4a68). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDLAppDelegate is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e08e0) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4ab8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDLTranslatorResponder is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0958) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4b30). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDLMessageBoxPresenter is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0980) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4b58). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDL_cocoametalview is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e09d0) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4ba8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDLOpenGLContext is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0a20) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4bf8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDL_ShapeData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0a98) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4c70). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDL_CocoaClosure is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0ae8) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4cc0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDL_VideoData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0b38) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4d10). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDL_WindowData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0b88) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4d60). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDLWindow is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0bb0) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4d88). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class Cocoa_WindowListener is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0bd8) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4db0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class SDLView is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0c50) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4e28). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class METAL_RenderData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0cc8) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4ea0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[68494]: Class METAL_TextureData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13a9e0d18) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x147ac4ef0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+[2026-12-16 17:32:52,917][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-16 17:32:52,931][root][INFO] - Cached 'proprio' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-16 17:32:52,953][root][INFO] - Cached 'state' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+17:32:53 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+$VENV/lib/python3.10/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `step()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+$VENV/lib/python3.10/site-packages/lance/__init__.py:298: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.
+  warnings.warn(
+$VENV/lib/python3.10/site-packages/lancedb/__init__.py:294: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn instead.
+  warnings.warn(
+1869611 valid starting points found for evaluation.
+[  25638   85954   98325  112807  129786  179580  192893  237610  246076
+  248645  252907  257320  276798  305625  326394  346192  384296  392997
+  420800  427208  427672  516259  537832  567190  572571  576936  623374
+  637593  638139  651980  652515  667345  668227  674039  679201  712122
+  736190  740528  789715  815441  847658  850457  905511  956133  975105
+  995057  996104 1010764 1015161 1017961 1031562 1033619 1055963 1070008
+ 1086829 1119345 1153108 1180925 1182293 1232676 1259934 1272415 1299529
+ 1301714 1324238 1349749 1391303 1419813 1438926 1515320 1539474 1563319
+ 1572187 1629712 1664669 1684090 1690834 1712841 1747729 1774313 1786902
+ 1787604 1905991 1913227 1952514 2019521 2036852 2054684 2057415 2067140
+ 2125296 2149245 2164010 2210731 2279653 2283086 2285979 2311190 2321558
+ 2329006]
+EVAL_ACTION_HISTORY={"current_dataset_row_action_used": false, "initial_rows": "rows[t-slots:t]", "mode": "expert_continuation", "online_update": "shift in executed primitive actions", "padding": "raw-zero left padding only before episode start", "slots": 5, "target_action_visible": false}
+{'success_rate': 95.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True, False,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True, False,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True, False,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'candidate_action_sequences_sum': 0.0, 'candidate_action_sequences_mean': 0.0, 'candidate_action_steps_sum': 0.0, 'candidate_action_steps_mean': 0.0, 'candidate_sequences_sum': 0.0, 'candidate_sequences_mean': 0.0, 'configured_candidate_action_steps_per_solve_sum': 0.0, 'configured_candidate_action_steps_per_solve_mean': 0.0, 'configured_candidate_sequences_per_solve_sum': 0.0, 'configured_candidate_sequences_per_solve_mean': 0.0, 'final_mean_rescored_sequences_sum': 0.0, 'final_mean_rescored_sequences_mean': 0.0, 'forward_calls_sum': 10.0, 'forward_calls_mean': 5.0, 'get_cost_calls_sum': 0.0, 'get_cost_calls_mean': 0.0, 'intent_norm_sum': 17.46067762374878, 'intent_norm_mean': 8.73033881187439, 'solve_time_sum': 1.7995719583705068, 'solve_time_mean': 0.8997859791852534, 'terminal_latent_error_sum': 7.389745235443115, 'terminal_latent_error_mean': 3.6948726177215576, 'num_solves': 2.0}, 'eval_total_time': 24.312421083450317, 'cem_time_per_step': 0.8997859791852534, 'cem_time_per_episode': 0.017995719583705067, 'get_cost_calls': 0.0, 'candidate_action_sequences': 0.0, 'candidate_action_steps': 0.0, 'configured_candidate_sequences_per_solve': 0.0, 'configured_candidate_action_steps_per_solve': 0.0, 'final_mean_rescored_sequences': 0.0}

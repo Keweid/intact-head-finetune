@@ -1,0 +1,10 @@
+- solver=direct
+- policy=pilot_roll_u1500/weights_epoch_1.pt
+- seed=100
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/pilot_roll/pusht_direct_s100.txt
+- solver.device=cpu

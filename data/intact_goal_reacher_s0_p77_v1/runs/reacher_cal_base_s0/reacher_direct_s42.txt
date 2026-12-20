@@ -1,0 +1,65 @@
+
+==== CONFIG ====
+cache_dir: $STUDY_DATA
+solver:
+  _target_: direct_solver.DirectSolver
+  model: ???
+  batch_size: 1
+  num_samples: 1
+  var_scale: 0.0
+  n_steps: 0
+  topk: 1
+  device: cpu
+  seed: ${seed}
+world:
+  env_name: swm/ReacherDMControl-v0
+  num_envs: ${eval.num_eval}
+  max_episode_steps: 100
+  task: qpos_match
+dataset:
+  stats: ${eval.dataset_name}
+  keys_to_cache:
+  - action
+seed: 42
+policy: intact_goal_reacher_s0_p77_v1/weights_epoch_1.pt
+sdpa_backend: math
+plan_config:
+  horizon: 5
+  receding_horizon: 5
+  action_block: 5
+eval:
+  num_eval: 100
+  goal_offset_steps: 25
+  eval_budget: 50
+  img_size: 224
+  dataset_name: dmc/reacher_random
+  protocol: official
+  inference_mode: direct
+  callables:
+  - method: set_state
+    args:
+      qpos:
+        value: qpos
+      qvel:
+        value: qvel
+  - method: set_target_qpos
+    args:
+      target_qpos:
+        value: goal_qpos
+output:
+  filename: runs/reacher_cal_base_s0/reacher_direct_s42.txt
+
+==== RESULTS ====
+metrics: {'success_rate': 97.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True, False,  True,  True,
+        True,  True,  True,  True,  True, False,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'candidate_action_sequences_sum': 0.0, 'candidate_action_sequences_mean': 0.0, 'candidate_action_steps_sum': 0.0, 'candidate_action_steps_mean': 0.0, 'candidate_sequences_sum': 0.0, 'candidate_sequences_mean': 0.0, 'configured_candidate_action_steps_per_solve_sum': 0.0, 'configured_candidate_action_steps_per_solve_mean': 0.0, 'configured_candidate_sequences_per_solve_sum': 0.0, 'configured_candidate_sequences_per_solve_mean': 0.0, 'final_mean_rescored_sequences_sum': 0.0, 'final_mean_rescored_sequences_mean': 0.0, 'forward_calls_sum': 10.0, 'forward_calls_mean': 5.0, 'get_cost_calls_sum': 0.0, 'get_cost_calls_mean': 0.0, 'intent_norm_sum': 11.123215436935425, 'intent_norm_mean': 5.561607718467712, 'solve_time_sum': 7.515192000195384, 'solve_time_mean': 3.757596000097692, 'terminal_latent_error_sum': 4.904641151428223, 'terminal_latent_error_mean': 2.4523205757141113, 'num_solves': 2.0}, 'eval_total_time': 63.18406009674072, 'cem_time_per_step': 3.757596000097692, 'cem_time_per_episode': 0.07515192000195384, 'get_cost_calls': 0.0, 'candidate_action_sequences': 0.0, 'candidate_action_steps': 0.0, 'configured_candidate_sequences_per_solve': 0.0, 'configured_candidate_action_steps_per_solve': 0.0, 'final_mean_rescored_sequences': 0.0}
+evaluation_time: 63.18406009674072 seconds

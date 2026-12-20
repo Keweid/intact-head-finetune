@@ -1,0 +1,71 @@
+
+==== CONFIG ====
+cache_dir: $STUDY_DATA
+solver:
+  _target_: abcd_solvers.GuardedCEMSolver
+  model: ???
+  batch_size: 25
+  num_samples: 128
+  var_scale: 0.25
+  n_steps: 3
+  topk: 16
+  device: cpu
+  seed: ${seed}
+  update_alpha: 1.0
+  std_floor: 0.0001
+  std_cap: 10.0
+  actor_covariance: false
+  trust_lambda: 0.0
+world:
+  env_name: swm/PushT-v1
+  num_envs: ${eval.num_eval}
+  max_episode_steps: 100
+dataset:
+  stats: ${eval.dataset_name}
+  keys_to_cache:
+  - action
+  - proprio
+  - state
+seed: 202
+policy: intact_goal_pusht_s0_p77_v1/weights_epoch_1.pt
+sdpa_backend: math
+plan_config:
+  horizon: 5
+  receding_horizon: 5
+  action_block: 5
+eval:
+  num_eval: 100
+  goal_offset_steps: 25
+  eval_budget: 50
+  episode_manifest: null
+  episode_split: test
+  img_size: 224
+  dataset_name: pusht_expert_train
+  protocol: official
+  inference_mode: guarded_a
+  callables:
+  - method: _set_state
+    args:
+      state:
+        value: state
+  - method: _set_goal_state
+    args:
+      goal_state:
+        value: goal_state
+output:
+  filename: runs/guarded_base/pusht_guarded_a_s202.txt
+
+==== RESULTS ====
+metrics: {'success_rate': 94.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True,  True,
+       False,  True, False,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True, False,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True,  True,  True, False,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+       False,  True,  True,  True,  True,  True,  True,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'candidate_action_sequences_sum': 42624.0, 'candidate_action_sequences_mean': 21312.0, 'candidate_action_steps_sum': 213120.0, 'candidate_action_steps_mean': 106560.0, 'configured_actor_covariance_sum': 0.0, 'configured_actor_covariance_mean': 0.0, 'configured_candidate_action_steps_per_solve_sum': 3840.0, 'configured_candidate_action_steps_per_solve_mean': 1920.0, 'configured_candidate_sequences_per_solve_sum': 768.0, 'configured_candidate_sequences_per_solve_mean': 384.0, 'configured_final_mean_rescores_per_solve_sum': 2.0, 'configured_final_mean_rescores_per_solve_mean': 1.0, 'configured_horizon_sum': 10.0, 'configured_horizon_mean': 5.0, 'configured_initial_std_sum': 0.5, 'configured_initial_std_mean': 0.25, 'configured_iterations_sum': 6.0, 'configured_iterations_mean': 3.0, 'configured_num_samples_sum': 256.0, 'configured_num_samples_mean': 128.0, 'configured_std_cap_sum': 20.0, 'configured_std_cap_mean': 10.0, 'configured_std_floor_sum': 0.0002, 'configured_std_floor_mean': 0.0001, 'configured_topk_sum': 32.0, 'configured_topk_mean': 16.0, 'configured_trust_lambda_sum': 0.0, 'configured_trust_lambda_mean': 0.0, 'configured_update_alpha_sum': 2.0, 'configured_update_alpha_mean': 1.0, 'final_mean_rescored_sum': 2.0, 'final_mean_rescored_mean': 1.0, 'final_mean_rescored_sequences_sum': 111.0, 'final_mean_rescored_sequences_mean': 55.5, 'get_cost_calls_sum': 20.0, 'get_cost_calls_mean': 10.0, 'global_best_preserved_sum': 2.0, 'global_best_preserved_mean': 1.0, 'reference_forced_every_round_sum': 2.0, 'reference_forced_every_round_mean': 1.0, 'selected_reference_sum': 0.0, 'selected_reference_mean': 0.0, 'solve_time_sum': 201.09976812498644, 'solve_time_mean': 100.54988406249322, 'solved_envs_sum': 111.0, 'solved_envs_mean': 55.5, 'num_solves': 2.0}, 'eval_total_time': 280.9506449699402, 'cem_time_per_step': 100.54988406249322, 'cem_time_per_episode': 2.010997681249864, 'get_cost_calls': 20.0, 'candidate_action_sequences': 42624.0, 'candidate_action_steps': 213120.0, 'configured_candidate_sequences_per_solve': 384.0, 'configured_candidate_action_steps_per_solve': 1920.0, 'final_mean_rescored_sequences': 111.0}
+evaluation_time: 280.9506449699402 seconds

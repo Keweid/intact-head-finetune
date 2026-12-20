@@ -1,0 +1,3 @@
+[2026-12-17 16:27:30,560][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-17 16:27:31,368][root][INFO] - Cached 'proprio' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-17 16:27:32,062][root][INFO] - Cached 'state' from '$STUDY_DATA/datasets/pusht_expert_train.h5'

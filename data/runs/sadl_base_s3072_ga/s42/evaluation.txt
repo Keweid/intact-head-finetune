@@ -1,0 +1,73 @@
+
+==== CONFIG ====
+cache_dir: $STUDY_DATA
+solver:
+  _target_: abcd_solvers.GuardedCEMSolver
+  model: ???
+  batch_size: 1
+  num_samples: 128
+  var_scale: 0.25
+  n_steps: 3
+  topk: 16
+  device: cpu
+  seed: ${seed}
+  update_alpha: 1.0
+  std_floor: 0.0001
+  std_cap: 10.0
+  actor_covariance: false
+  actor_cov_target_rms: 0.25
+  actor_cov_min: 0.05
+  actor_cov_max: 0.5
+  trust_lambda: 0.0
+world:
+  env_name: swm/PushT-v1
+  num_envs: ${eval.num_eval}
+  max_episode_steps: 100
+dataset:
+  stats: ${eval.dataset_name}
+  keys_to_cache:
+  - action
+  - proprio
+  - state
+seed: 42
+policy: sadl_pusht_s3072/weights_epoch_1.pt
+plan_config:
+  horizon: 5
+  receding_horizon: 5
+  action_block: 5
+eval:
+  num_eval: 100
+  goal_offset_steps: 25
+  eval_budget: 50
+  episode_manifest: null
+  episode_split: test
+  img_size: 224
+  dataset_name: pusht_expert_train
+  actor_warmstart: true
+  callables:
+  - method: _set_state
+    args:
+      state:
+        value: state
+  - method: _set_goal_state
+    args:
+      goal_state:
+        value: goal_state
+  save_video: false
+output:
+  filename: $STUDY_DATA/runs/sadl_base_s3072_ga/s42/evaluation.txt
+
+==== RESULTS ====
+metrics: {'success_rate': 91.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True, False,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True, False,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True, False, False,  True,
+        True]), 'seeds': None, 'solver_timing': {'base_cost_mean_sum': 85.74301986694336, 'base_cost_mean_mean': 42.87150993347168, 'base_cost_sum_sum': 12646.721432685852, 'base_cost_sum_mean': 6323.360716342926, 'candidate_action_sequences_sum': 46080.0, 'candidate_action_sequences_mean': 23040.0, 'candidate_action_steps_sum': 230400.0, 'candidate_action_steps_mean': 115200.0, 'configured_actor_cov_max_sum': 1.0, 'configured_actor_cov_max_mean': 0.5, 'configured_actor_cov_min_sum': 0.1, 'configured_actor_cov_min_mean': 0.05, 'configured_actor_cov_target_rms_sum': 0.5, 'configured_actor_cov_target_rms_mean': 0.25, 'configured_actor_covariance_sum': 0.0, 'configured_actor_covariance_mean': 0.0, 'configured_horizon_sum': 10.0, 'configured_horizon_mean': 5.0, 'configured_initial_std_sum': 0.5, 'configured_initial_std_mean': 0.25, 'configured_iterations_sum': 6.0, 'configured_iterations_mean': 3.0, 'configured_num_samples_sum': 256.0, 'configured_num_samples_mean': 128.0, 'configured_rollout_budget_sum': 3840.0, 'configured_rollout_budget_mean': 1920.0, 'configured_std_cap_sum': 20.0, 'configured_std_cap_mean': 10.0, 'configured_std_floor_sum': 0.0002, 'configured_std_floor_mean': 0.0001, 'configured_topk_sum': 32.0, 'configured_topk_mean': 16.0, 'configured_trust_lambda_sum': 0.0, 'configured_trust_lambda_mean': 0.0, 'configured_update_alpha_sum': 2.0, 'configured_update_alpha_mean': 1.0, 'final_mean_rescored_sum': 2.0, 'final_mean_rescored_mean': 1.0, 'final_rescore_calls_sum': 120.0, 'final_rescore_calls_mean': 60.0, 'get_cost_calls_sum': 480.0, 'get_cost_calls_mean': 240.0, 'get_cost_time_sum': 17.31360149383545, 'get_cost_time_mean': 8.656800746917725, 'global_best_preserved_sum': 2.0, 'global_best_preserved_mean': 1.0, 'initial_scale_rms_sum': 0.5, 'initial_scale_rms_mean': 0.25, 'predicted_non_degrading_sum': 120.0, 'predicted_non_degrading_mean': 60.0, 'predicted_non_degrading_fraction_sum': 2.0, 'predicted_non_degrading_fraction_mean': 1.0, 'reference_forced_every_round_sum': 2.0, 'reference_forced_every_round_mean': 1.0, 'returns_observed_choice_sum': 2.0, 'returns_observed_choice_mean': 1.0, 'scored_rounds_sum': 360.0, 'scored_rounds_mean': 180.0, 'sdpa_math_only_sum': 0.0, 'sdpa_math_only_mean': 0.0, 'selected_reference_sum': 0.0, 'selected_reference_mean': 0.0, 'solve_time_sum': 22.35300898551941, 'solve_time_mean': 11.176504492759705, 'solved_envs_sum': 120.0, 'solved_envs_mean': 60.0, 'trust_cost_mean_sum': 0.1216836732874314, 'trust_cost_mean_mean': 0.0608418366437157, 'trust_cost_sum_sum': 21.705434553325176, 'trust_cost_sum_mean': 10.852717276662588, 'num_solves': 2}, 'eval_total_time': 27.23639988899231, 'cem_time_per_step': 11.176504492759705, 'cem_time_per_episode': 0.2235300898551941, 'get_cost_calls': 480.0, 'rollout_candidates': 230400.0, 'configured_rollout_candidates_per_solve': 1920.0}
+evaluation_time: 27.23639988899231 seconds

@@ -1,0 +1,10 @@
+- solver=direct
+- policy=ft_native_u2000/weights_epoch_1.pt
+- seed=108
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/ft_native/pusht_direct_s108.txt
+- solver.device=cpu

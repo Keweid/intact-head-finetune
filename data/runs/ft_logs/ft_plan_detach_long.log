@@ -1,0 +1,35 @@
+训练集 17432 条示范，留出 1253 条（共排除 1253 条评测示范），潜变量 2336736 行，含缺失动作 0 行
+微调前 留出集 {"native": -1.274038016796112, "roll_mse": 0.33673589676618576, "plan": 0.16812574490904808, "teacher_mse": 0.18850839510560036}
+{"update": 250, "sec": 88, "loss": -1.3944, "native": -1.05237, "roll": -0.44571, "plan": 0.10368, "grad": 4.68392}
+{"update": 500, "sec": 182, "loss": -1.56948, "native": -1.10965, "roll": -0.54764, "plan": 0.08781, "grad": 4.49404}
+{"update": 750, "sec": 279, "loss": -1.64763, "native": -1.13357, "roll": -0.5947, "plan": 0.08064, "grad": 4.60797}
+{"update": 1000, "sec": 375, "loss": -1.67932, "native": -1.14002, "roll": -0.6172, "plan": 0.07789, "grad": 4.60663, "held": {"native": -1.11861, "roll_mse": 0.30049, "plan": 0.08378, "teacher_mse": 0.19022}}
+{"update": 1250, "sec": 471, "loss": -1.72786, "native": -1.1541, "roll": -0.64795, "plan": 0.0742, "grad": 4.46962}
+{"update": 1500, "sec": 560, "loss": -1.7538, "native": -1.1615, "roll": -0.66541, "plan": 0.0731, "grad": 4.49499}
+{"update": 1750, "sec": 636, "loss": -1.76733, "native": -1.16607, "roll": -0.67469, "plan": 0.07344, "grad": 4.64032}
+{"update": 2000, "sec": 712, "loss": -1.80454, "native": -1.18201, "roll": -0.69282, "plan": 0.07028, "grad": 4.76115, "held": {"native": -1.18018, "roll_mse": 0.27945, "plan": 0.07471, "teacher_mse": 0.18624}}
+{"update": 2250, "sec": 787, "loss": -1.81716, "native": -1.1835, "roll": -0.70192, "plan": 0.06826, "grad": 4.79755}
+{"update": 2500, "sec": 862, "loss": -1.85814, "native": -1.19874, "roll": -0.72753, "plan": 0.06813, "grad": 4.6621}
+{"update": 2750, "sec": 937, "loss": -1.87685, "native": -1.20413, "roll": -0.7387, "plan": 0.06598, "grad": 4.666}
+{"update": 3000, "sec": 1012, "loss": -1.87523, "native": -1.2041, "roll": -0.73699, "plan": 0.06586, "grad": 4.54574, "held": {"native": -1.20225, "roll_mse": 0.27109, "plan": 0.07412, "teacher_mse": 0.18351}}
+{"update": 3250, "sec": 1088, "loss": -1.90916, "native": -1.2133, "roll": -0.76005, "plan": 0.0642, "grad": 4.53545}
+{"update": 3500, "sec": 1163, "loss": -1.92626, "native": -1.22133, "roll": -0.76844, "plan": 0.06351, "grad": 4.62969}
+{"update": 3750, "sec": 1254, "loss": -1.94179, "native": -1.22766, "roll": -0.77749, "plan": 0.06336, "grad": 4.54569}
+{"update": 4000, "sec": 1349, "loss": -1.95612, "native": -1.23352, "roll": -0.78554, "plan": 0.06294, "grad": 4.45076, "held": {"native": -1.22219, "roll_mse": 0.26833, "plan": 0.06957, "teacher_mse": 0.18152}}
+{"update": 4250, "sec": 1461, "loss": -1.9767, "native": -1.23986, "roll": -0.7983, "plan": 0.06146, "grad": 4.5215}
+{"update": 4500, "sec": 1571, "loss": -1.98364, "native": -1.24335, "roll": -0.80235, "plan": 0.06207, "grad": 4.5117}
+{"update": 4750, "sec": 1671, "loss": -1.99571, "native": -1.24799, "roll": -0.80838, "plan": 0.06066, "grad": 4.47977}
+{"update": 5000, "sec": 1764, "loss": -2.01177, "native": -1.25559, "roll": -0.8178, "plan": 0.06162, "grad": 4.37688, "held": {"native": -1.23509, "roll_mse": 0.26054, "plan": 0.06837, "teacher_mse": 0.17909}}
+{"update": 5250, "sec": 1858, "loss": -2.0201, "native": -1.25609, "roll": -0.82402, "plan": 0.06002, "grad": 4.40386}
+{"update": 5500, "sec": 1944, "loss": -2.0365, "native": -1.26272, "roll": -0.83288, "plan": 0.0591, "grad": 4.30296}
+{"update": 5750, "sec": 2021, "loss": -2.04569, "native": -1.26556, "roll": -0.839, "plan": 0.05887, "grad": 4.21975}
+{"update": 6000, "sec": 2097, "loss": -2.05659, "native": -1.27234, "roll": -0.8438, "plan": 0.05955, "grad": 4.20648, "held": {"native": -1.25195, "roll_mse": 0.25753, "plan": 0.06929, "teacher_mse": 0.1779}}
+{"update": 6250, "sec": 2173, "loss": -2.05146, "native": -1.26942, "roll": -0.84199, "plan": 0.05995, "grad": 4.18487}
+{"update": 6500, "sec": 2249, "loss": -2.07022, "native": -1.27739, "roll": -0.85216, "plan": 0.05933, "grad": 4.16381}
+{"update": 6750, "sec": 2324, "loss": -2.06592, "native": -1.27556, "roll": -0.84982, "plan": 0.05946, "grad": 4.06483}
+{"update": 7000, "sec": 2400, "loss": -2.06112, "native": -1.27274, "roll": -0.84702, "plan": 0.05864, "grad": 4.08956, "held": {"native": -1.25982, "roll_mse": 0.25744, "plan": 0.06783, "teacher_mse": 0.17735}}
+{"update": 7250, "sec": 2478, "loss": -2.09404, "native": -1.28639, "roll": -0.86607, "plan": 0.05842, "grad": 4.00683}
+{"update": 7500, "sec": 2550, "loss": -2.07683, "native": -1.27876, "roll": -0.85701, "plan": 0.05894, "grad": 3.99236}
+{"update": 7750, "sec": 2623, "loss": -2.08205, "native": -1.27985, "roll": -0.86061, "plan": 0.05841, "grad": 3.9109}
+{"update": 8000, "sec": 2696, "loss": -2.09002, "native": -1.28445, "roll": -0.86363, "plan": 0.05806, "grad": 4.01093, "held": {"native": -1.26328, "roll_mse": 0.25568, "plan": 0.06674, "teacher_mse": 0.17722}}
+已保存 ft_plan_detach_long_u8000

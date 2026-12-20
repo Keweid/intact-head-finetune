@@ -1,0 +1,12 @@
+# large or third-party artefacts: fetched or rebuilt, never committed
+heads/*.safetensors
+release_assets/
+data/checkpoints/*/weights_epoch_1.pt
+data/datasets
+data/latents
+data/downloads/leplanner/
+data/downloads/*.tar.gz
+# local
+__pycache__/
+*.pyc
+.DS_Store

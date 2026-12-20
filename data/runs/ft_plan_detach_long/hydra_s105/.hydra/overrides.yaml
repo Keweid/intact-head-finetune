@@ -1,0 +1,10 @@
+- solver=direct
+- policy=ft_plan_detach_long_u8000/weights_epoch_1.pt
+- seed=105
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/ft_plan_detach_long/pusht_direct_s105.txt
+- solver.device=cpu

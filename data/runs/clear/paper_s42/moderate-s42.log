@@ -1,0 +1,5 @@
+08:48:22 | INFO  | __init__.py | JAX version 0.6.2 available.
+08:48:22 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+$VENV/lib/python3.10/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `step()` method is not within the observation space.[0m
+[run_clear] TAG=paper_s42 CKPT=ft_s42_u2000 MODE=direct LEVEL=moderate SEED=42 MANIFEST=$STUDY_DATA/downloads/clear-lewm-v0.8/manifests/v0.8/pusht/moderate-seed42-n100.json exit=0

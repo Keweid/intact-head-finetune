@@ -1,0 +1,65 @@
+
+==== CONFIG ====
+cache_dir: $STUDY_DATA
+solver:
+  _target_: prior_only_solver.PriorOnlySolver
+  model: ???
+  batch_size: 1
+  num_samples: 300
+  var_scale: 1.0
+  n_steps: 30
+  topk: 30
+  device: cpu
+  seed: ${seed}
+world:
+  env_name: swm/PushT-v1
+  num_envs: ${eval.num_eval}
+  max_episode_steps: 100
+dataset:
+  stats: ${eval.dataset_name}
+  keys_to_cache:
+  - action
+  - proprio
+  - state
+seed: 202
+policy: sadl_pusht_s3072/weights_epoch_1.pt
+plan_config:
+  horizon: 5
+  receding_horizon: 5
+  action_block: 5
+eval:
+  num_eval: 100
+  goal_offset_steps: 25
+  eval_budget: 50
+  episode_manifest: null
+  episode_split: test
+  img_size: 224
+  dataset_name: pusht_expert_train
+  actor_warmstart: true
+  callables:
+  - method: _set_state
+    args:
+      state:
+        value: state
+  - method: _set_goal_state
+    args:
+      goal_state:
+        value: goal_state
+  save_video: false
+output:
+  filename: $STUDY_DATA/runs/sadl_base_s3072/s202/evaluation.txt
+
+==== RESULTS ====
+metrics: {'success_rate': 89.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True, False,
+       False,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True, False,  True,  True,  True, False, False,  True,
+        True,  True,  True,  True,  True,  True, False,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+       False,  True,  True,  True,  True,  True,  True,  True,  True,
+        True, False,  True,  True,  True, False,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True, False,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'candidate_action_steps_sum': 0.0, 'candidate_action_steps_mean': 0.0, 'configured_rollout_budget_sum': 0.0, 'configured_rollout_budget_mean': 0.0, 'get_cost_calls_sum': 0.0, 'get_cost_calls_mean': 0.0, 'solve_time_sum': 2.2955645419860957, 'solve_time_mean': 1.1477822709930479, 'num_solves': 2.0}, 'eval_total_time': 7.17868709564209, 'cem_time_per_step': 1.1477822709930479, 'cem_time_per_episode': 0.02295564541986096, 'get_cost_calls': 0.0, 'rollout_candidates': 0.0, 'configured_rollout_candidates_per_solve': 0.0}
+evaluation_time: 7.17868709564209 seconds

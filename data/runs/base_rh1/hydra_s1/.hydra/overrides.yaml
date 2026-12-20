@@ -1,0 +1,11 @@
+- solver=direct
+- policy=intact_goal_pusht_s0_p77_v1/weights_epoch_1.pt
+- seed=1
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/base_rh1/pusht_direct_s1.txt
+- plan_config.receding_horizon=1
+- solver.device=cpu

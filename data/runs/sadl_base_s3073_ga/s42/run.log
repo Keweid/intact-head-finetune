@@ -1,0 +1,35 @@
+[2026-12-18 15:51:38,350][datasets][INFO] - JAX version 0.6.2 available.
+15:51:40 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+[2026-12-18 15:51:40,704][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-18 15:51:40,730][root][INFO] - Cached 'proprio' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-18 15:51:40,772][root][INFO] - Cached 'state' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+15:51:41 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+1869611 valid starting points found for evaluation.
+[ 103269  150184  159880  179079  201651  209205  216277  221566  229724
+  305387  309524  332782  363829  378171  388504  429182  445382  457039
+  472601  531426  532307  561403  645490  671634  730625  761580  771155
+  829080  852195  858340  866978  867793  907581  941628  962190 1015378
+ 1020306 1024570 1028314 1038305 1043438 1054160 1054327 1085455 1093764
+ 1099997 1113796 1169353 1175198 1206090 1237188 1279151 1281748 1299045
+ 1322832 1470879 1475278 1488695 1504904 1529254 1564102 1582184 1593699
+ 1595232 1602929 1627742 1634787 1635364 1673916 1715130 1733142 1737286
+ 1768109 1772553 1775643 1790685 1805070 1816034 1823017 1832717 1854738
+ 1877814 1920109 1933146 1945717 1946720 1962433 1966654 2004990 2005637
+ 2069925 2083016 2094994 2111868 2154356 2164193 2194412 2255956 2263224
+ 2275272]
+EVAL_ACTION_HISTORY={"block_size": 5, "current_dataset_row_action_used": false, "initial_rows": "rows[t-slots:t]", "mode": "expert_continuation", "module": "action_history", "n_blocks": 1, "online_update": "shift in executed primitive actions", "padding": "raw-zero left padding only before episode start", "slots": 5, "target_action_visible": false}
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+{'success_rate': 91.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True, False,  True, False,
+        True,  True,  True, False,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True, False,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True, False,  True,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'base_cost_mean_sum': 87.80286708593368, 'base_cost_mean_mean': 43.90143354296684, 'base_cost_sum_sum': 13766.174123048782, 'base_cost_sum_mean': 6883.087061524391, 'candidate_action_sequences_sum': 46080.0, 'candidate_action_sequences_mean': 23040.0, 'candidate_action_steps_sum': 230400.0, 'candidate_action_steps_mean': 115200.0, 'configured_actor_cov_max_sum': 1.0, 'configured_actor_cov_max_mean': 0.5, 'configured_actor_cov_min_sum': 0.1, 'configured_actor_cov_min_mean': 0.05, 'configured_actor_cov_target_rms_sum': 0.5, 'configured_actor_cov_target_rms_mean': 0.25, 'configured_actor_covariance_sum': 0.0, 'configured_actor_covariance_mean': 0.0, 'configured_horizon_sum': 10.0, 'configured_horizon_mean': 5.0, 'configured_initial_std_sum': 0.5, 'configured_initial_std_mean': 0.25, 'configured_iterations_sum': 6.0, 'configured_iterations_mean': 3.0, 'configured_num_samples_sum': 256.0, 'configured_num_samples_mean': 128.0, 'configured_rollout_budget_sum': 3840.0, 'configured_rollout_budget_mean': 1920.0, 'configured_std_cap_sum': 20.0, 'configured_std_cap_mean': 10.0, 'configured_std_floor_sum': 0.0002, 'configured_std_floor_mean': 0.0001, 'configured_topk_sum': 32.0, 'configured_topk_mean': 16.0, 'configured_trust_lambda_sum': 0.0, 'configured_trust_lambda_mean': 0.0, 'configured_update_alpha_sum': 2.0, 'configured_update_alpha_mean': 1.0, 'final_mean_rescored_sum': 2.0, 'final_mean_rescored_mean': 1.0, 'final_rescore_calls_sum': 120.0, 'final_rescore_calls_mean': 60.0, 'get_cost_calls_sum': 480.0, 'get_cost_calls_mean': 240.0, 'get_cost_time_sum': 16.227025508880615, 'get_cost_time_mean': 8.113512754440308, 'global_best_preserved_sum': 2.0, 'global_best_preserved_mean': 1.0, 'initial_scale_rms_sum': 0.5, 'initial_scale_rms_mean': 0.25, 'predicted_non_degrading_sum': 120.0, 'predicted_non_degrading_mean': 60.0, 'predicted_non_degrading_fraction_sum': 2.0, 'predicted_non_degrading_fraction_mean': 1.0, 'reference_forced_every_round_sum': 2.0, 'reference_forced_every_round_mean': 1.0, 'returns_observed_choice_sum': 2.0, 'returns_observed_choice_mean': 1.0, 'scored_rounds_sum': 360.0, 'scored_rounds_mean': 180.0, 'sdpa_math_only_sum': 0.0, 'sdpa_math_only_mean': 0.0, 'selected_reference_sum': 1.0, 'selected_reference_mean': 0.5, 'solve_time_sum': 21.090806007385254, 'solve_time_mean': 10.545403003692627, 'solved_envs_sum': 120.0, 'solved_envs_mean': 60.0, 'trust_cost_mean_sum': 0.12176435336470603, 'trust_cost_mean_mean': 0.06088217668235302, 'trust_cost_sum_sum': 21.700241327285767, 'trust_cost_sum_mean': 10.850120663642883, 'num_solves': 2}, 'eval_total_time': 25.916446924209595, 'cem_time_per_step': 10.545403003692627, 'cem_time_per_episode': 0.21090806007385254, 'get_cost_calls': 480.0, 'rollout_candidates': 230400.0, 'configured_rollout_candidates_per_solve': 1920.0}
+[run_sadl] TAG=sadl_base_s3073_ga CKPT=sadl_pusht_s3073 PLANNER=guarded_a SEED=42 exit=0

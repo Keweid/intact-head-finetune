@@ -1,0 +1,42 @@
+13:58:12 | INFO  | __init__.py | JAX version 0.6.2 available.
+13:58:15 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+[2026-12-17 13:58:15,317][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/tworoom.h5'
+[2026-12-17 13:58:15,319][root][INFO] - Cached 'proprio' from '$STUDY_DATA/datasets/tworoom.h5'
+13:58:15 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+$VENV/lib/python3.10/site-packages/gymnasium/utils/passive_env_checker.py:130: UserWarning: [33mWARN: The obs returned by the `reset()` method was expecting a numpy array, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+$VENV/lib/python3.10/site-packages/gymnasium/utils/passive_env_checker.py:130: UserWarning: [33mWARN: The obs returned by the `step()` method was expecting a numpy array, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+$VENV/lib/python3.10/site-packages/lance/__init__.py:298: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.
+  warnings.warn(
+$VENV/lib/python3.10/site-packages/lancedb/__init__.py:294: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn instead.
+  warnings.warn(
+670809 valid starting points found for evaluation.
+[  2576   7015  40866  61377  77312  81529  94388  98741 121905 141291
+ 141941 152300 169005 173992 188814 229473 233867 236915 240620 257855
+ 260797 261630 286933 296496 307239 307672 331367 337550 340569 344318
+ 349934 357854 371456 383744 384479 390295 395414 402423 407469 407863
+ 413278 448680 458387 473571 475988 479677 487996 489363 493274 513076
+ 517325 537833 557559 574813 577755 581446 587328 613027 621877 623262
+ 624621 630985 633493 639925 643717 653798 667133 679880 692392 697880
+ 698976 699193 711941 712694 726578 732787 740570 747289 751838 752411
+ 752702 763833 768153 781132 786606 792668 794033 800317 800957 803264
+ 821192 821805 838390 839583 845538 850350 851438 877086 884304 917955]
+EVAL_ACTION_HISTORY={"current_dataset_row_action_used": false, "initial_rows": "rows[t-slots:t]", "mode": "expert_continuation", "online_update": "shift in executed primitive actions", "padding": "raw-zero left padding only before episode start", "slots": 5, "target_action_visible": false}
+{'success_rate': 100.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'candidate_action_sequences_sum': 0.0, 'candidate_action_sequences_mean': 0.0, 'candidate_action_steps_sum': 0.0, 'candidate_action_steps_mean': 0.0, 'candidate_sequences_sum': 0.0, 'candidate_sequences_mean': 0.0, 'configured_candidate_action_steps_per_solve_sum': 0.0, 'configured_candidate_action_steps_per_solve_mean': 0.0, 'configured_candidate_sequences_per_solve_sum': 0.0, 'configured_candidate_sequences_per_solve_mean': 0.0, 'final_mean_rescored_sequences_sum': 0.0, 'final_mean_rescored_sequences_mean': 0.0, 'forward_calls_sum': 10.0, 'forward_calls_mean': 5.0, 'get_cost_calls_sum': 0.0, 'get_cost_calls_mean': 0.0, 'intent_norm_sum': 14.03364896774292, 'intent_norm_mean': 7.01682448387146, 'solve_time_sum': 1.794999041594565, 'solve_time_mean': 0.8974995207972825, 'terminal_latent_error_sum': 4.548881888389587, 'terminal_latent_error_mean': 2.2744409441947937, 'num_solves': 2.0}, 'eval_total_time': 14.858323097229004, 'cem_time_per_step': 0.8974995207972825, 'cem_time_per_episode': 0.01794999041594565, 'get_cost_calls': 0.0, 'candidate_action_sequences': 0.0, 'candidate_action_steps': 0.0, 'configured_candidate_sequences_per_solve': 0.0, 'configured_candidate_action_steps_per_solve': 0.0, 'final_mean_rescored_sequences': 0.0}
+[run_official] TASK=tworoom SOLVER=direct MODE=direct INTACT_ALIGN= INTACT_RENDER_FIX= CKPT=ftroll_tworoom_u2000 exit=0

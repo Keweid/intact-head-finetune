@@ -1,0 +1,131 @@
+
+[1] 微调只改了动作头
+通过  cubeconf_main_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  cubeconf_roll_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  cubefix_ref_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  cubefix_roll_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  cubefix_w025_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_align_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_confirm_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_cube_s0_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_fixed_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_native_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_plan_detach_long_u8000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_plan_detach_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_plan_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_plan_w4_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_planonly_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_reacher_s0_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_roll_detach_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_roll_long_u8000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_roll_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_s0_r1_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_s0_r2_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_s3072_r1_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_s3072_r2_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_s3072_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_s42_r1_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_s42_r2_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_s42_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ft_tworoom_s0_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ftroll_pusht_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  ftroll_tworoom_u2000: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+通过  pilot_roll_u1500: 参数名一致=True  改动 14/14 个动作头张量  动作头之外改动 0 个
+
+[2] 评测起点的复现（pusht_expert_train）
+通过  base_rh5 种子 200: 100 个起点全部对上 100/100  起点最大偏差 0.00e+00  25 步后目标最大偏差 0.00e+00
+通过  base_rh5 种子 0: 100 个起点全部对上 100/100  起点最大偏差 0.00e+00  25 步后目标最大偏差 0.00e+00
+通过  ft_confirm 种子 205: 100 个起点全部对上 100/100  起点最大偏差 0.00e+00  25 步后目标最大偏差 0.00e+00
+通过  base_s42 种子 42: 100 个起点全部对上 100/100  起点最大偏差 0.00e+00  25 步后目标最大偏差 0.00e+00
+
+[3] 推理时动作头的真实输入 对 微调时的输入（PushT，评测种子 200，底座 0）
+      画面历史形状 [100, 1, 3, 224, 224]  动作历史形状 [100, 1, 10]  规划段数 5  带前缀动作 False  模型处于训练模式 False
+通过  起点潜变量：评测现场编码 对 缓存，平均距离 0.0000（最大 0.0000；相隔 5 步的距离为 6.26）
+通过  目标潜变量：评测现场编码 对 缓存中 25 步后的那一帧，最大距离 0.0000
+      上一段动作：评测给的 对 数据集里真实的上一段，平均绝对差 0.0000；对“零动作”的差 0.6798；对全 0 的差 0.6771
+18:59:33 | INFO  | __init__.py | JAX version 0.6.2 available.
+18:59:33 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+18:59:33 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+通过  展开过程：finetune.unroll 的 5 段输出 对 官方 get_action 的输出，最大差 4.99e-06（动作标准差约 1）
+通过  动作标准化：微调用的标准差 [0.208467, 0.206749] 对 官方评测用的 [0.208467, 0.206749]，相对差 0.0000%
+通过  执行的动作：规划的第 1 段按官方均值方差还原 对 环境实际执行的指令（未终止的步），最大差 3.13e-08
+
+[2] 评测起点的复现（tworoom）
+通过  tworoom_base_s0 种子 200: 第 1 步后的位置 对 数据集起点（按环境顺序），最大偏差 3.61，中位 1.99（示范里一步最多走 10.00；顺序打乱时中位偏差 49.4）
+通过  tworoom_ft_s0 种子 207: 第 1 步后的位置 对 数据集起点（按环境顺序），最大偏差 4.48，中位 2.72（示范里一步最多走 5.00；顺序打乱时中位偏差 55.8）
+
+[4] 成功判定与官方一致
+通过  721 次评测中 721 次与官方打印的成功率完全相同
+
+[5] 配对：两组评测的起点和目标相同
+通过  base_rh5 对 ft_confirm: 13 个共同种子，起点与目标最大差 0.0e+00
+通过  base_s42 对 ft_s42: 13 个共同种子，起点与目标最大差 0.0e+00
+通过  base_s3072 对 ft_s3072: 13 个共同种子，起点与目标最大差 0.0e+00
+通过  base_rh5 对 guarded_base: 10 个共同种子，起点与目标最大差 0.0e+00
+通过  base_rh5 对 guarded_ft: 10 个共同种子，起点与目标最大差 0.0e+00
+通过  tworoom_base_s0 对 tworoom_ft_s0: 10 个共同种子，第 1 步后的位置最大差 6.39（两个模型第 1 步动作不同，容许两步之内）
+
+[6] 被评测的示范确实没有进入微调数据
+通过  ft_confirm_u2000: 评测过的种子 [0, 1, 42, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209]  未列入留出的 []  数据集 pusht_expert_train
+通过  ft_s42_u2000: 评测过的种子 [0, 1, 42, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209]  未列入留出的 []  数据集 pusht_expert_train
+通过  ft_s3072_u2000: 评测过的种子 [0, 1, 42, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209]  未列入留出的 []  数据集 pusht_expert_train
+通过  ft_tworoom_s0_u2000: 评测过的种子 [200, 201, 202, 203, 204, 205, 206, 207, 208, 209]  未列入留出的 []  数据集 tworoom
+
+[8] 官方评测记录：权重、抽题、同题、留出
+通过  ft_confirm: 13 次评测  权重校验和一致=True  与 base_rh5 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_fixed: 13 次评测  权重校验和一致=True  与 base_rh5 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_s42: 13 次评测  权重校验和一致=True  与 base_s42 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_s3072: 13 次评测  权重校验和一致=True  与 base_s3072 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_s0_r1: 13 次评测  权重校验和一致=True  与 base_rh5 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_s0_r2: 13 次评测  权重校验和一致=True  与 base_rh5 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_s42_r1: 13 次评测  权重校验和一致=True  与 base_s42 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_s42_r2: 13 次评测  权重校验和一致=True  与 base_s42 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_s3072_r1: 13 次评测  权重校验和一致=True  与 base_s3072 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_s3072_r2: 13 次评测  权重校验和一致=True  与 base_s3072 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_fixed_rh1: 13 次评测  权重校验和一致=True  与 base_rh1 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  tworoom_ft_s0: 10 次评测  权重校验和一致=True  与 tworoom_base_s0 同题 9 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ftroll_pusht: 13 次评测  权重校验和一致=True  与 base_rh5 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ftroll_tworoom: 10 次评测  权重校验和一致=True  与 tworoom_base_s0 同题 9 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  cubefix_roll: 20 次评测  权重校验和一致=True  与 cube_base_s0 同题 10 个种子=True  抽题复现 20/20  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  cubefix_w025: 10 次评测  权重校验和一致=True  与 cube_base_dev 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  cubefix_ref: 10 次评测  权重校验和一致=True  与 cube_base_dev 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  reacher_cal_ft_s0: 13 次评测  权重校验和一致=True  与 reacher_cal_base_s0 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：按 10,000 × 201 重建）
+通过  reacher_ft_s0: 10 次评测  权重校验和一致=True  与 reacher_base_s0 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：按 10,000 × 201 重建）
+通过  cube_ft_s0: 10 次评测  权重校验和一致=True  与 cube_base_s0 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_align: 13 次评测  权重校验和一致=True  与 base_align 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_align_off: 13 次评测  权重校验和一致=True  与 base_rh5 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_align_rh1: 10 次评测  权重校验和一致=True  与 base_rh1 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  ft_fixed_evalalign: 13 次评测  权重校验和一致=True  与 base_align 同题 13 个种子=True  抽题复现 13/13  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  cubeconf_main: 10 次评测  权重校验和一致=True  与 cubeconf_base 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  cubeconf_roll: 10 次评测  权重校验和一致=True  与 cubeconf_base 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  cubeswap_rescue: 10 次评测  权重校验和一致=True  与 cubeconf_base 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  cubeswap_rescue_dev: 10 次评测  权重校验和一致=True  与 cube_base_dev 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+通过  cubeswap_rescue_orig: 10 次评测  权重校验和一致=True  与 cube_base_s0 同题 10 个种子=True  抽题复现 10/10  进过微调的被评测示范 0 条（索引来源：数据集）
+
+[9] 动作历史对齐对照与 Cube 夹爪互换
+通过  base_align: 13 次评测  对齐开关=1  通道供体=无  通道=无  被评测的检查点=intact_goal_pusht_s0_p77_v1  日志一致=True
+通过  ft_align: 13 次评测  对齐开关=1  通道供体=无  通道=无  被评测的检查点=ft_align_u2000  日志一致=True
+通过  ft_align_off: 13 次评测  对齐开关=关  通道供体=无  通道=无  被评测的检查点=ft_align_u2000  日志一致=True
+通过  ft_align_rh1: 10 次评测  对齐开关=1  通道供体=无  通道=无  被评测的检查点=ft_align_u2000  日志一致=True
+通过  ft_fixed_evalalign: 13 次评测  对齐开关=1  通道供体=无  通道=无  被评测的检查点=ft_fixed_u2000  日志一致=True
+通过  cubeconf_base: 10 次评测  对齐开关=关  通道供体=无  通道=无  被评测的检查点=intact_goal_cube_s0_p77_v1  日志一致=True
+通过  cubeconf_main: 10 次评测  对齐开关=关  通道供体=无  通道=无  被评测的检查点=cubeconf_main_u2000  日志一致=True
+通过  cubeconf_roll: 10 次评测  对齐开关=关  通道供体=无  通道=无  被评测的检查点=cubeconf_roll_u2000  日志一致=True
+通过  cubeswap_rescue: 10 次评测  对齐开关=关  通道供体=intact_goal_cube_s0_p77_v1/weights_epoch_1.pt  通道=4  被评测的检查点=cubeconf_main_u2000  日志一致=True
+通过  cubeswap_induce: 10 次评测  对齐开关=关  通道供体=cubeconf_main_u2000/weights_epoch_1.pt  通道=4  被评测的检查点=intact_goal_cube_s0_p77_v1  日志一致=True
+通过  cubeswap_rescue_dev: 10 次评测  对齐开关=关  通道供体=intact_goal_cube_s0_p77_v1/weights_epoch_1.pt  通道=4  被评测的检查点=cubefix_ref_u2000  日志一致=True
+通过  cubeswap_induce_dev: 10 次评测  对齐开关=关  通道供体=cubefix_ref_u2000/weights_epoch_1.pt  通道=4  被评测的检查点=intact_goal_cube_s0_p77_v1  日志一致=True
+通过  cubeswap_rescue_orig: 10 次评测  对齐开关=关  通道供体=intact_goal_cube_s0_p77_v1/weights_epoch_1.pt  通道=4  被评测的检查点=ft_cube_s0_u2000  日志一致=True
+通过  cubeswap_induce_orig: 10 次评测  对齐开关=关  通道供体=ft_cube_s0_u2000/weights_epoch_1.pt  通道=4  被评测的检查点=intact_goal_cube_s0_p77_v1  日志一致=True
+通过  ft_align 与 ft_fixed 的微调设置只差: ['align', 'name']
+通过  cubeconf_main_u2000: 留出种子含 300 到 309=True  权重 原生 1.0 展开模仿 0.0 终点 1.0
+通过  cubeconf_roll_u2000: 留出种子含 300 到 309=True  权重 原生 1.0 展开模仿 1.0 终点 1.0
+通过  互换框架自检，供体与被评测模型相同: 与 cubefix_ref 的普通评测逐位相同
+通过  互换框架自检，5 个通道全部取自供体（被评测的是原始模型）: 与 cubefix_ref 的普通评测逐位相同
+通过  cubeswap_induce: 10 次评测  与 cubeconf_base 同题=True  进过供体微调的被评测示范 0 条（索引来源：数据集）
+通过  cubeswap_induce_dev: 10 次评测  与 cube_base_dev 同题=True  进过供体微调的被评测示范 0 条（索引来源：数据集）
+通过  cubeswap_induce_orig: 10 次评测  与 cube_base_s0 同题=True  进过供体微调的被评测示范 0 条（索引来源：数据集）
+
+[7] 缺失动作的位置
+      tworoom: 缺失动作 10000 行，其中位于示范最后一步的占 100.0%
+      ogbench/cube_single_expert: 缺失动作 10000 行，其中位于示范最后一步的占 100.0%

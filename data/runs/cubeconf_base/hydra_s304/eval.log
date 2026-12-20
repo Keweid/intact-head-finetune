@@ -1,0 +1,9 @@
+[2026-12-17 16:32:08,654][absl][INFO] - MUJOCO_GL=glfw, attempting to import specified OpenGL backend.
+[2026-12-17 16:32:08,978][absl][INFO] - MuJoCo library version is: 3.8.1
+[2026-12-17 16:32:38,840][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/ogbench/cube_single_expert.h5'
+[2026-12-17 16:56:09,956][absl][INFO] - MUJOCO_GL=glfw, attempting to import specified OpenGL backend.
+[2026-12-17 16:56:10,513][absl][INFO] - MuJoCo library version is: 3.8.1
+[2026-12-17 16:56:36,829][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/ogbench/cube_single_expert.h5'
+[2026-12-17 18:57:21,885][absl][INFO] - MUJOCO_GL=glfw, attempting to import specified OpenGL backend.
+[2026-12-17 18:57:22,049][absl][INFO] - MuJoCo library version is: 3.8.1
+[2026-12-17 18:57:44,828][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/ogbench/cube_single_expert.h5'

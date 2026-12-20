@@ -1,0 +1,4 @@
+[2026-12-18 14:58:43,844][datasets][INFO] - JAX version 0.6.2 available.
+[2026-12-18 14:58:46,071][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-18 14:58:46,090][root][INFO] - Cached 'proprio' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-18 14:58:46,123][root][INFO] - Cached 'state' from '$STUDY_DATA/datasets/pusht_expert_train.h5'

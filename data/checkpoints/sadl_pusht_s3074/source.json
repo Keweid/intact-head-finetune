@@ -1,0 +1,64 @@
+{
+  "weights_from": "huggingface.co/DavidSunok/SADL checkpoints/intact/single_task/seed3074/pusht/weights_epoch_1.pt",
+  "weights_sha256": "83ec505237da43429ae4010f846a2084de73a16ea08fa063f0404147afa5e5b0",
+  "training_config": {
+    "seed": 3074,
+    "epochs": 1,
+    "lr": 0.0005,
+    "warmup_fraction": 0.01,
+    "scheduler": "cosine",
+    "weight_decay": 0.001,
+    "grad_clip": 1.0,
+    "workers": 24,
+    "prefetch_factor": 4,
+    "train_fraction": 0.9,
+    "precision": "bf16",
+    "deterministic": false,
+    "sigreg_weight": 0.015,
+    "sadl_weight": 0.01,
+    "bn_momentum": 0.1,
+    "pred_proj_norm": "batch",
+    "objective": "intact",
+    "image_size": 224,
+    "frames": 8,
+    "frameskip": 5,
+    "history_size": 3,
+    "latent_dim": 192,
+    "encoder_sdpa": "all_flash",
+    "predictor_sdpa": "flash",
+    "checkpoint_encoder": false,
+    "checkpoint_predictor": false,
+    "execution": "sadl_fast",
+    "checkpoint_every": 1000,
+    "log_every": 50,
+    "tasks": [
+      "pusht"
+    ],
+    "world_size": 4,
+    "micro_batch": 64,
+    "accumulation": 1,
+    "global_batch": 256,
+    "epoch": "largest_task_once_with_smaller_task_repeats",
+    "core_depth": 2,
+    "core_heads": 4,
+    "actor_hidden": 576,
+    "actor_experts": 4,
+    "prediction_norm": "none",
+    "id": "INTACT_PUSHT_S3074",
+    "sampling": "balanced",
+    "downstream": "transformer_mlp"
+  },
+  "action_stats": {
+    "mean": [
+      -0.007812755182385445,
+      0.006860560737550259
+    ],
+    "std": [
+      0.20824122428894043,
+      0.20649132132530212
+    ],
+    "ddof": 1
+  },
+  "code_from": "github.com/zju3dv/SADL",
+  "code_commit": "dc19e23622091251d84ce31cf69b6f8c9e5c493c"
+}

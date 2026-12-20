@@ -1,0 +1,56 @@
+cache_dir: $STUDY_DATA
+solver:
+  _target_: abcd_solvers.GuardedCEMSolver
+  model: ???
+  batch_size: 1
+  num_samples: 128
+  var_scale: 0.25
+  n_steps: 3
+  topk: 16
+  device: cpu
+  seed: ${seed}
+  update_alpha: 1.0
+  std_floor: 0.0001
+  std_cap: 10.0
+  actor_covariance: false
+  actor_cov_target_rms: 0.25
+  actor_cov_min: 0.05
+  actor_cov_max: 0.5
+  trust_lambda: 0.0
+world:
+  env_name: swm/PushT-v1
+  num_envs: ${eval.num_eval}
+  max_episode_steps: ???
+dataset:
+  stats: ${eval.dataset_name}
+  keys_to_cache:
+  - action
+  - proprio
+  - state
+seed: 203
+policy: sadl_pusht_s3074/weights_epoch_1.pt
+plan_config:
+  horizon: 5
+  receding_horizon: 5
+  action_block: 5
+eval:
+  num_eval: 100
+  goal_offset_steps: 25
+  eval_budget: 50
+  episode_manifest: null
+  episode_split: test
+  img_size: 224
+  dataset_name: pusht_expert_train
+  actor_warmstart: true
+  callables:
+  - method: _set_state
+    args:
+      state:
+        value: state
+  - method: _set_goal_state
+    args:
+      goal_state:
+        value: goal_state
+  save_video: false
+output:
+  filename: $STUDY_DATA/runs/sadl_base_s3074_ga/s203/evaluation.txt

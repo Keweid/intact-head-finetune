@@ -1,0 +1,35 @@
+[2026-12-18 14:56:47,505][datasets][INFO] - JAX version 0.6.2 available.
+14:56:49 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+[2026-12-18 14:56:49,858][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-18 14:56:49,882][root][INFO] - Cached 'proprio' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-18 14:56:49,922][root][INFO] - Cached 'state' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+14:56:50 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+1869611 valid starting points found for evaluation.
+[ 103269  150184  159880  179079  201651  209205  216277  221566  229724
+  305387  309524  332782  363829  378171  388504  429182  445382  457039
+  472601  531426  532307  561403  645490  671634  730625  761580  771155
+  829080  852195  858340  866978  867793  907581  941628  962190 1015378
+ 1020306 1024570 1028314 1038305 1043438 1054160 1054327 1085455 1093764
+ 1099997 1113796 1169353 1175198 1206090 1237188 1279151 1281748 1299045
+ 1322832 1470879 1475278 1488695 1504904 1529254 1564102 1582184 1593699
+ 1595232 1602929 1627742 1634787 1635364 1673916 1715130 1733142 1737286
+ 1768109 1772553 1775643 1790685 1805070 1816034 1823017 1832717 1854738
+ 1877814 1920109 1933146 1945717 1946720 1962433 1966654 2004990 2005637
+ 2069925 2083016 2094994 2111868 2154356 2164193 2194412 2255956 2263224
+ 2275272]
+EVAL_ACTION_HISTORY={"block_size": 5, "current_dataset_row_action_used": false, "initial_rows": "rows[t-slots:t]", "mode": "expert_continuation", "module": "action_history", "n_blocks": 1, "online_update": "shift in executed primitive actions", "padding": "raw-zero left padding only before episode start", "slots": 5, "target_action_visible": false}
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+{'success_rate': 92.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True, False,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True, False,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True, False,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'candidate_action_steps_sum': 0.0, 'candidate_action_steps_mean': 0.0, 'configured_rollout_budget_sum': 0.0, 'configured_rollout_budget_mean': 0.0, 'get_cost_calls_sum': 0.0, 'get_cost_calls_mean': 0.0, 'solve_time_sum': 2.0183393329789396, 'solve_time_mean': 1.0091696664894698, 'num_solves': 2.0}, 'eval_total_time': 6.5458831787109375, 'cem_time_per_step': 1.0091696664894698, 'cem_time_per_episode': 0.020183393329789398, 'get_cost_calls': 0.0, 'rollout_candidates': 0.0, 'configured_rollout_candidates_per_solve': 0.0}
+[run_sadl] TAG=sadlft_s3072 CKPT=sadlft_s3072_u2000 PLANNER=direct SEED=42 exit=0

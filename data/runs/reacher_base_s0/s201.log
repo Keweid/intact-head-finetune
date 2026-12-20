@@ -1,0 +1,43 @@
+07:58:13 | INFO  | __init__.py | JAX version 0.6.2 available.
+07:58:18 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+[2026-12-17 07:58:19,058][absl][INFO] - MUJOCO_GL=glfw, attempting to import specified OpenGL backend.
+[2026-12-17 07:58:19,791][absl][INFO] - MuJoCo library version is: 3.8.1
+$VENV/lib/python3.10/site-packages/gymnasium/envs/registration.py:728: UserWarning: [33mWARN: The environment is being initialised with render_mode='rgb_array' that is not in the possible render_modes ([]).[0m
+  logger.warn(
+[2026-12-17 07:58:26,836][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/dmc/reacher_random.h5'
+07:58:27 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+Context leak detected, CoreAnalytics returned false
+Context leak detected, CoreAnalytics returned false
+Context leak detected, CoreAnalytics returned false
+Context leak detected, CoreAnalytics returned false
+Context leak detected, CoreAnalytics returned false
+$VENV/lib/python3.10/site-packages/lance/__init__.py:298: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.
+  warnings.warn(
+$VENV/lib/python3.10/site-packages/lancedb/__init__.py:294: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn instead.
+  warnings.warn(
+1760000 valid starting points found for evaluation.
+[   5197    7351    9939   35086   40402   52726   61539  111214  117271
+  126649  139971  181362  269181  304254  311214  350879  377555  406697
+  412122  426405  436597  449002  465722  467851  472253  502533  510818
+  554580  593636  602079  633960  645291  648860  696621  716043  740005
+  745624  759698  836850  860906  904903  921342  933662  981028  981509
+ 1015074 1017632 1018378 1044533 1059600 1060693 1078572 1090948 1098280
+ 1123393 1149128 1149818 1166031 1189794 1219038 1224123 1249073 1280184
+ 1303214 1322523 1359930 1374906 1382385 1394664 1414730 1471830 1485411
+ 1487517 1504250 1542305 1552091 1556660 1558463 1574507 1582888 1595476
+ 1617189 1635953 1656256 1700661 1719828 1759198 1776662 1786596 1789150
+ 1799432 1822340 1831554 1836962 1856197 1904806 1916365 1924777 1977938
+ 1991243]
+EVAL_ACTION_HISTORY={"current_dataset_row_action_used": false, "initial_rows": "rows[t-slots:t]", "mode": "expert_continuation", "online_update": "shift in executed primitive actions", "padding": "raw-zero left padding only before episode start", "slots": 5, "target_action_visible": false}
+{'success_rate': 87.0, 'episode_successes': array([ True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True,  True,  True, False,  True, False, False,  True,
+        True,  True,  True,  True,  True, False,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True, False,  True,  True,  True,  True,
+       False,  True, False,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True, False,  True, False,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'candidate_action_sequences_sum': 0.0, 'candidate_action_sequences_mean': 0.0, 'candidate_action_steps_sum': 0.0, 'candidate_action_steps_mean': 0.0, 'candidate_sequences_sum': 0.0, 'candidate_sequences_mean': 0.0, 'configured_candidate_action_steps_per_solve_sum': 0.0, 'configured_candidate_action_steps_per_solve_mean': 0.0, 'configured_candidate_sequences_per_solve_sum': 0.0, 'configured_candidate_sequences_per_solve_mean': 0.0, 'final_mean_rescored_sequences_sum': 0.0, 'final_mean_rescored_sequences_mean': 0.0, 'forward_calls_sum': 10.0, 'forward_calls_mean': 5.0, 'get_cost_calls_sum': 0.0, 'get_cost_calls_mean': 0.0, 'intent_norm_sum': 24.910253524780273, 'intent_norm_mean': 12.455126762390137, 'solve_time_sum': 6.918752874713391, 'solve_time_mean': 3.4593764373566955, 'terminal_latent_error_sum': 11.597042560577393, 'terminal_latent_error_mean': 5.798521280288696, 'num_solves': 2.0}, 'eval_total_time': 68.21969985961914, 'cem_time_per_step': 3.4593764373566955, 'cem_time_per_episode': 0.06918752874713391, 'get_cost_calls': 0.0, 'candidate_action_sequences': 0.0, 'candidate_action_steps': 0.0, 'configured_candidate_sequences_per_solve': 0.0, 'configured_candidate_action_steps_per_solve': 0.0, 'final_mean_rescored_sequences': 0.0}

@@ -1,0 +1,37 @@
+[2026-12-18 15:08:02,113][datasets][INFO] - JAX version 0.6.2 available.
+15:08:04 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+[2026-12-18 15:08:04,465][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-18 15:08:04,492][root][INFO] - Cached 'proprio' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+[2026-12-18 15:08:04,535][root][INFO] - Cached 'state' from '$STUDY_DATA/datasets/pusht_expert_train.h5'
+15:08:05 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+1869611 valid starting points found for evaluation.
+[   5367   30663   72001   79773   82087   90559   97589  104058  113985
+  142781  166359  201985  268653  307584  327994  336131  417758  420498
+  424512  511987  527209  553120  553712  564053  566974  624390  635106
+  654004  698020  784367  789288  816966  836934  865862  876256 1021930
+ 1024265 1038270 1046077 1049934 1068583 1078899 1106956 1119458 1137116
+ 1177936 1216034 1237748 1238140 1275116 1291663 1316448 1343788 1368611
+ 1409383 1443697 1453462 1467150 1496937 1511514 1519327 1544226 1550057
+ 1572948 1575418 1578092 1590666 1630700 1635019 1643945 1693356 1697118
+ 1701294 1716252 1728765 1731071 1734607 1774844 1779003 1782374 1822613
+ 1831227 1842216 1883836 1909499 1918005 1926735 1946643 1963937 1982622
+ 1985740 2016897 2032277 2079177 2121306 2147917 2201775 2279768 2281682
+ 2320197]
+EVAL_ACTION_HISTORY={"block_size": 5, "current_dataset_row_action_used": false, "initial_rows": "rows[t-slots:t]", "mode": "expert_continuation", "module": "action_history", "n_blocks": 1, "online_update": "shift in executed primitive actions", "padding": "raw-zero left padding only before episode start", "slots": 5, "target_action_visible": false}
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+$VENV/lib/python3.10/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `step()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+{'success_rate': 89.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True,  True,  True,  True, False,  True,  True,  True,
+        True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True, False, False,  True,
+        True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True,  True,  True, False,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True, False,  True,  True,  True,
+        True,  True, False,  True,  True,  True,  True,  True,  True,
+       False]), 'seeds': None, 'solver_timing': {'candidate_action_steps_sum': 0.0, 'candidate_action_steps_mean': 0.0, 'configured_rollout_budget_sum': 0.0, 'configured_rollout_budget_mean': 0.0, 'get_cost_calls_sum': 0.0, 'get_cost_calls_mean': 0.0, 'solve_time_sum': 2.083472124009859, 'solve_time_mean': 1.0417360620049294, 'num_solves': 2.0}, 'eval_total_time': 6.759280204772949, 'cem_time_per_step': 1.0417360620049294, 'cem_time_per_episode': 0.020834721240098587, 'get_cost_calls': 0.0, 'rollout_candidates': 0.0, 'configured_rollout_candidates_per_solve': 0.0}
+[run_sadl] TAG=sadlft_s3074 CKPT=sadlft_s3074_u2000 PLANNER=direct SEED=200 exit=0

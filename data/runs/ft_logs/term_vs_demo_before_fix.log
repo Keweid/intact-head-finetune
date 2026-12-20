@@ -1,0 +1,24 @@
+19:38:27 | INFO  | __init__.py | JAX version 0.6.2 available.
+19:38:27 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+19:38:27 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+19:38:28 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+19:38:28 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+19:38:28 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+19:38:28 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+pusht_expert_train  留出示范 2160 条，片段 8192 个，原始检查点 intact_goal_pusht_s0_p77_v1
+  示范动作: 想象的终点误差 均值 0.0600  中位数 0.0284
+  base: 均值 0.1684  中位数 0.0391  比示范更低的片段占 37.0%  与示范之比（均值） 2.81  动作误差 0.3353
+  ft_fixed_u2000: 均值 0.0668  中位数 0.0198  比示范更低的片段占 61.1%  与示范之比（均值） 1.11  动作误差 0.3291
+  ft_roll_u2000: 均值 0.1174  中位数 0.0310  比示范更低的片段占 44.6%  与示范之比（均值） 1.96  动作误差 0.2595
+  ftroll_pusht_u2000: 均值 0.0802  中位数 0.0242  比示范更低的片段占 54.6%  与示范之比（均值） 1.34  动作误差 0.2619
+  ft_native_u2000: 均值 0.1641  中位数 0.0376  比示范更低的片段占 38.7%  与示范之比（均值） 2.74  动作误差 0.3291
+19:38:44 | INFO  | __init__.py | JAX version 0.6.2 available.
+19:38:45 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+19:38:45 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+19:38:45 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+19:38:45 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+tworoom  留出示范 2049 条，片段 8192 个，原始检查点 intact_goal_tworoom_s0_p77_v1
+  示范动作: 想象的终点误差 均值 0.2034  中位数 0.0976
+  base: 均值 0.3100  中位数 0.0773  比示范更低的片段占 56.0%  与示范之比（均值） 1.52  动作误差 0.9491
+  ft_tworoom_s0_u2000: 均值 0.0413  中位数 0.0325  比示范更低的片段占 96.5%  与示范之比（均值） 0.20  动作误差 0.9738
+  ftroll_tworoom_u2000: 均值 0.0427  中位数 0.0330  比示范更低的片段占 95.8%  与示范之比（均值） 0.21  动作误差 0.9341

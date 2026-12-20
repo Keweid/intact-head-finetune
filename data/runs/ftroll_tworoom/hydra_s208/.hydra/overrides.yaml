@@ -1,0 +1,10 @@
+- solver=direct
+- policy=ftroll_tworoom_u2000/weights_epoch_1.pt
+- seed=208
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/ftroll_tworoom/tworoom_direct_s208.txt
+- solver.device=cpu

@@ -1,0 +1,10 @@
+base_retest eval-seed 200 exit=0 'success_rate': 90.0
+base_retest eval-seed 201 exit=0 'success_rate': 85.0
+base_retest eval-seed 202 exit=0 'success_rate': 88.0
+base_retest eval-seed 203 exit=0 'success_rate': 80.0
+base_retest eval-seed 205 exit=0 'success_rate': 88.0
+base_retest eval-seed 204 exit=0 'success_rate': 91.0
+base_retest eval-seed 207 exit=0 'success_rate': 93.0
+base_retest eval-seed 206 exit=0 'success_rate': 92.0
+base_retest eval-seed 209 exit=0 'success_rate': 91.0
+base_retest eval-seed 208 exit=0 'success_rate': 90.0

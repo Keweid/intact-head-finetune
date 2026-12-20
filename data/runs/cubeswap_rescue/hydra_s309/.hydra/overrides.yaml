@@ -1,0 +1,10 @@
+- solver=direct
+- policy=cubeconf_main_u2000/weights_epoch_1.pt
+- seed=309
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/cubeswap_rescue/cube_direct_s309.txt
+- solver.device=cpu

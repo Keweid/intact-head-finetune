@@ -1,0 +1,4 @@
+09:30:33 | INFO  | __init__.py | JAX version 0.6.2 available.
+09:30:34 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+[run_clear] TAG=clearroll_s0 CKPT=clearroll_s0_u2000 MODE=direct LEVEL=moderate SEED=1 MANIFEST=$STUDY_DATA/downloads/clear-lewm-v0.8/manifests/v0.8/pusht/moderate-seed1-n100.json exit=0

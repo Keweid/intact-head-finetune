@@ -1,0 +1,17 @@
+16:31:37 | INFO  | __init__.py | JAX version 0.6.2 available.
+16:31:38 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+16:31:38 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+16:31:38 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+留出示范 2822 条，片段 8192 个；闭合片段 2007 个（24.5%）；微调模型 cubeconf_main_u2000
+== 闭合片段（2007 个）
+  终点损失对动作的平均梯度幅度（×1e3，标准化单位）: 第1维 11.172  第2维 15.411  第3维 39.495  第4维 1.365  第5维 3.082   夹爪 / 其余 4 维的平均 = 0.18
+  想象的终点损失: demo 0.0599  base 0.1703  tuned 0.0142  tuned_body_base_grip 0.0264  base_body_tuned_grip 0.1566
+  微调使终点损失下降 0.1561；只换夹爪通道下降 0.0137（占 9%），只换其余 4 维下降 0.1439（占 92%）
+== 其他片段（6185 个）
+  终点损失对动作的平均梯度幅度（×1e3，标准化单位）: 第1维 13.340  第2维 18.316  第3维 57.261  第4维 1.165  第5维 2.600   夹爪 / 其余 4 维的平均 = 0.12
+  想象的终点损失: demo 0.1192  base 0.2009  tuned 0.0173  tuned_body_base_grip 0.0223  base_body_tuned_grip 0.1968
+  微调使终点损失下降 0.1836；只换夹爪通道下降 0.0041（占 2%），只换其余 4 维下降 0.1786（占 97%）
+== 全部片段（8192 个）
+  终点损失对动作的平均梯度幅度（×1e3，标准化单位）: 第1维 12.809  第2维 17.604  第3维 52.909  第4维 1.214  第5维 2.718   夹爪 / 其余 4 维的平均 = 0.13
+  想象的终点损失: demo 0.1047  base 0.1934  tuned 0.0165  tuned_body_base_grip 0.0233  base_body_tuned_grip 0.1869
+  微调使终点损失下降 0.1769；只换夹爪通道下降 0.0065（占 4%），只换其余 4 维下降 0.1701（占 96%）

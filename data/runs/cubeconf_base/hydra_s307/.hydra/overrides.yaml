@@ -1,0 +1,10 @@
+- solver=direct
+- policy=intact_goal_cube_s0_p77_v1/weights_epoch_1.pt
+- seed=307
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/cubeconf_base/cube_direct_s307.txt
+- solver.device=cpu

@@ -1,0 +1,114 @@
+共 26 份清单、2600 题，涉及 1199 条不同的示范；编号写入 $STUDY_DATA/clear_manifests/cube/holdout_episodes.json
+cube_random direct moderate seed 0 exit=0 SR=10.0
+cube_random direct moderate seed 1 exit=0 SR=22.0
+cube_random direct moderate seed 42 exit=0 SR=15.0
+cube_random direct strict seed 0 exit=0 SR=3.0
+cube_random direct strict seed 1 exit=0 SR=8.0
+cube_random direct strict seed 42 exit=0 SR=8.0
+随机策略 moderate 种子 0: 参考 10，本机 10，逐局一致 100 / 100
+随机策略 moderate 种子 1: 参考 22，本机 22，逐局一致 100 / 100
+随机策略 moderate 种子 42: 参考 15，本机 15，逐局一致 100 / 100
+随机策略 strict 种子 0: 参考 3，本机 3，逐局一致 100 / 100
+随机策略 strict 种子 1: 参考 7，本机 8，逐局一致 99 / 100
+随机策略 strict 种子 42: 参考 8，本机 8，逐局一致 100 / 100
+环境核对通过 10:48
+cubeclear_main 微调完成 10:56
+cubeclear_roll 微调完成 11:09
+cube_base direct moderate seed 0 exit=0 SR=100.0
+cube_base direct moderate seed 1 exit=0 SR=100.0
+cube_base direct moderate seed 42 exit=0 SR=100.0
+cube_base direct moderate seed 200 exit=0 SR=100.0
+cube_base direct moderate seed 201 exit=0 SR=100.0
+cube_base direct moderate seed 202 exit=0 SR=100.0
+cube_base direct moderate seed 203 exit=0 SR=100.0
+cube_base direct moderate seed 204 exit=0 SR=100.0
+cube_base direct moderate seed 205 exit=0 SR=100.0
+cube_base direct moderate seed 206 exit=0 SR=100.0
+cube_base direct moderate seed 207 exit=0 SR=100.0
+cube_base direct moderate seed 208 exit=0 SR=100.0
+cube_base direct moderate seed 209 exit=0 SR=100.0
+cube_base direct strict seed 0 exit=0 SR=90.0
+cube_base direct strict seed 1 exit=0 SR=85.0
+cube_base direct strict seed 42 exit=0 SR=91.0
+cube_base direct strict seed 200 exit=0 SR=92.0
+cube_base direct strict seed 201 exit=0 SR=90.0
+cube_base direct strict seed 202 exit=0 SR=93.0
+cube_base direct strict seed 203 exit=0 SR=86.0
+cube_base direct strict seed 204 exit=0 SR=89.0
+cube_base direct strict seed 205 exit=0 SR=92.0
+cube_base direct strict seed 206 exit=0 SR=88.0
+cube_base direct strict seed 207 exit=0 SR=84.0
+cube_base direct strict seed 208 exit=0 SR=93.0
+cube_base direct strict seed 209 exit=0 SR=87.0
+cubeclear_main direct moderate seed 0 exit=0 SR=99.0
+cubeclear_main direct moderate seed 1 exit=0 SR=100.0
+cubeclear_main direct moderate seed 42 exit=0 SR=98.0
+cubeclear_main direct moderate seed 200 exit=0 SR=98.0
+cubeclear_main direct moderate seed 201 exit=0 SR=98.0
+cubeclear_main direct moderate seed 202 exit=0 SR=98.0
+cubeclear_main direct moderate seed 203 exit=0 SR=99.0
+cubeclear_main direct moderate seed 204 exit=0 SR=98.0
+cubeclear_main direct moderate seed 205 exit=0 SR=100.0
+cubeclear_main direct moderate seed 206 exit=0 SR=98.0
+cubeclear_main direct moderate seed 207 exit=0 SR=96.0
+cubeclear_main direct moderate seed 208 exit=0 SR=97.0
+cubeclear_main direct moderate seed 209 exit=0 SR=95.0
+cubeclear_main direct strict seed 0 exit=0 SR=90.0
+cubeclear_main direct strict seed 1 exit=0 SR=85.0
+cubeclear_main direct strict seed 42 exit=0 SR=91.0
+cubeclear_main direct strict seed 200 exit=0 SR=89.0
+cubeclear_main direct strict seed 201 exit=0 SR=89.0
+cubeclear_main direct strict seed 202 exit=0 SR=91.0
+cubeclear_main direct strict seed 203 exit=0 SR=86.0
+cubeclear_main direct strict seed 204 exit=0 SR=89.0
+cubeclear_main direct strict seed 205 exit=0 SR=94.0
+cubeclear_main direct strict seed 206 exit=0 SR=88.0
+cubeclear_main direct strict seed 207 exit=0 SR=79.0
+cubeclear_main direct strict seed 208 exit=0 SR=93.0
+cubeclear_main direct strict seed 209 exit=0 SR=86.0
+cubeclear_roll direct moderate seed 0 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 1 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 42 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 200 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 201 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 202 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 203 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 204 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 205 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 206 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 207 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 208 exit=0 SR=100.0
+cubeclear_roll direct moderate seed 209 exit=0 SR=100.0
+cubeclear_roll direct strict seed 0 exit=0 SR=88.0
+cubeclear_roll direct strict seed 1 exit=0 SR=83.0
+cubeclear_roll direct strict seed 42 exit=0 SR=91.0
+cubeclear_roll direct strict seed 200 exit=0 SR=92.0
+cubeclear_roll direct strict seed 201 exit=0 SR=91.0
+cubeclear_roll direct strict seed 202 exit=0 SR=91.0
+cubeclear_roll direct strict seed 203 exit=0 SR=86.0
+cubeclear_roll direct strict seed 204 exit=0 SR=92.0
+cubeclear_roll direct strict seed 205 exit=0 SR=93.0
+cubeclear_roll direct strict seed 206 exit=0 SR=89.0
+cubeclear_roll direct strict seed 207 exit=0 SR=83.0
+cubeclear_roll direct strict seed 208 exit=0 SR=95.0
+cubeclear_roll direct strict seed 209 exit=0 SR=90.0
+第一遍完成 15:19
+cube_base_r2 direct moderate seed 0 exit=0 SR=100.0
+cube_base_r2 direct moderate seed 1 exit=0 SR=100.0
+cube_base_r2 direct moderate seed 42 exit=0 SR=100.0
+cube_base_r2 direct strict seed 0 exit=0 SR=90.0
+cube_base_r2 direct strict seed 1 exit=0 SR=85.0
+cube_base_r2 direct strict seed 42 exit=0 SR=91.0
+cubeclear_main_r2 direct moderate seed 0 exit=0 SR=99.0
+cubeclear_main_r2 direct moderate seed 1 exit=0 SR=100.0
+cubeclear_main_r2 direct moderate seed 42 exit=0 SR=98.0
+cubeclear_main_r2 direct strict seed 0 exit=0 SR=90.0
+cubeclear_main_r2 direct strict seed 1 exit=0 SR=85.0
+cubeclear_main_r2 direct strict seed 42 exit=0 SR=91.0
+cubeclear_roll_r2 direct moderate seed 0 exit=0 SR=100.0
+cubeclear_roll_r2 direct moderate seed 1 exit=0 SR=100.0
+cubeclear_roll_r2 direct moderate seed 42 exit=0 SR=100.0
+cubeclear_roll_r2 direct strict seed 0 exit=0 SR=88.0
+cubeclear_roll_r2 direct strict seed 1 exit=0 SR=83.0
+cubeclear_roll_r2 direct strict seed 42 exit=0 SR=91.0
+官方清单上的第二遍完成 15:58

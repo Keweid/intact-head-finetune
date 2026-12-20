@@ -1,0 +1,11 @@
+- solver=guarded_a
+- policy=ft_confirm_u2000/weights_epoch_1.pt
+- seed=205
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=guarded_a
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/guarded_ft/pusht_guarded_a_s205.txt
+- solver.batch_size=25
+- solver.device=cpu

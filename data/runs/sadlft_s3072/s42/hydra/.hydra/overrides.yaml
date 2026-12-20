@@ -1,0 +1,12 @@
+- policy=sadlft_s3072_u2000/weights_epoch_1.pt
+- solver=cem
+- solver._target_=prior_only_solver.PriorOnlySolver
+- solver.batch_size=1
+- ++eval.actor_warmstart=true
+- plan_config.receding_horizon=5
+- eval.num_eval=100
+- seed=42
+- cache_dir=$STUDY_DATA
+- output.filename=$STUDY_DATA/runs/sadlft_s3072/s42/evaluation.txt
+- ++eval.save_video=false
+- solver.device=cpu
