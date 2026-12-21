@@ -1,7 +1,7 @@
 # Fine-tuning INTACT's action head for search-free control
 
 Code, per-episode evidence and fine-tuned action heads for the preprint
-*Fine-Tuning INTACT's Action Head for Search-Free Control: Earlier Goal Attainment on PushT and Grasp
+*Fine-Tuning INTACT's Action Head for Search-Free Control: Earlier Success on PushT and Phase-Specific
 Failures on Cube* ([paper/main.pdf](paper/main.pdf)).
 
 [INTACT](https://github.com/zju3dv/INTACT-JEPA) trains an action head jointly with a JEPA world model
@@ -551,7 +551,8 @@ This work was carried out with the assistance of Claude Fable 5.2 (Anthropic), u
 Code. The research idea, the direction of the study and the decisions at each stage are the
 author's. Under the author's ideas and guidance, the model wrote most of the code in this
 repository, ran the experiments and analyses, and prepared the first drafts of the paper and of this
-README. The author reviewed the work and takes responsibility for its content.
+README. The author reviewed the work and takes responsibility for its content. OpenAI Codex assisted
+with additional checks and editorial revisions of the paper. Neither model is an author.
 
 ## Licence and credits
 
@@ -571,7 +572,7 @@ Until the preprint has a DOI or an arXiv identifier, please cite the repository:
 ```bibtex
 @misc{duan2026headonly,
   title        = {Fine-Tuning {INTACT}'s Action Head for Search-Free Control:
-                  Earlier Goal Attainment on {PushT} and Grasp Failures on {Cube}},
+                  Earlier Success on {PushT} and Phase-Specific Failures on {Cube}},
   author       = {Duan, Kewei},
   year         = {2026},
   note         = {Preprint},
