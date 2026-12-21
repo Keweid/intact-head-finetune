@@ -2,7 +2,8 @@
 
 Code, per-episode evidence and fine-tuned action heads for the preprint
 *Fine-Tuning INTACT's Action Head for Search-Free Control: Earlier Success on PushT and Phase-Specific
-Failures on Cube* ([paper/main.pdf](paper/main.pdf)).
+Failures on Cube* ([paper/main.pdf](paper/main.pdf); Zenodo, DOI
+[10.5281/zenodo.25497491](https://doi.org/10.5281/zenodo.25497491)).
 
 [INTACT](https://github.com/zju3dv/INTACT-JEPA) trains an action head jointly with a JEPA world model
 and controls a robot with no search at test time. We fine-tune **only that action head** (2.9M of 21M parameters, about ten
@@ -567,17 +568,20 @@ the respective model cards for the terms of those weights. See `NOTICE.md`.
 
 ## Citation
 
-Until the preprint has a DOI or an arXiv identifier, please cite the repository:
+Please cite the preprint:
 
 ```bibtex
 @misc{duan2026headonly,
-  title        = {Fine-Tuning {INTACT}'s Action Head for Search-Free Control:
-                  Earlier Success on {PushT} and Phase-Specific Failures on {Cube}},
-  author       = {Duan, Kewei},
-  year         = {2026},
-  note         = {Preprint},
-  howpublished = {\url{https://github.com/Keweid/intact-head-finetune}}
+  title     = {Fine-Tuning {INTACT}'s Action Head for Search-Free Control:
+               Earlier Success on {PushT} and Phase-Specific Failures on {Cube}},
+  author    = {Duan, Kewei},
+  year      = {2026},
+  note      = {Preprint},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25497491},
+  url       = {https://doi.org/10.5281/zenodo.25497491}
 }
 ```
 
-The entry will be replaced when the preprint is posted.
+The DOI above names the version of 21 December 2026;
+[10.5281/zenodo.25497490](https://doi.org/10.5281/zenodo.25497490) always resolves to the latest version.
