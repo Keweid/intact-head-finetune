@@ -86,6 +86,26 @@ def main():
     print(f'  全部 {int(lost.sum())} 个丢局的起点都在第 7 到 12 步或第 95 到 100 步: 这 12 个起点步上丢 {int(lost[wide].sum())}/{int(wide.sum())}（{100 * lost[wide].mean():.1f}%），其余 {int((~wide).sum())} 局丢 {int(lost[~wide].sum())}')
     print('  （这个放宽的范围是看过三批之后才定的，只作描述；预先固定的是上面的窗口）')
 
+    # 第二轮复审（2026-12-20）之后加的事后敏感性分析：全新那批（评测种子 300 到 309）里，有些局的示范也出现在更早的评测中
+    # （评测种子 0、1、42、100 到 109、200 到 209）。被评测的动作头微调时已排除这些示范，所以这不是训练泄漏；
+    # 这里只看去掉这些局以后，窗口内外的对比变不变。
+    earlier_demo, earlier_pair = set(), set()
+    for tag, seeds in (('cube_base_s0', (0, 1, 42) + tuple(range(200, 210))), ('cube_base_dev', tuple(range(100, 110)))):
+        for seed in seeds:
+            e, st, _ = record(BASE, tag, seed)
+            earlier_demo.update(e.tolist()); earlier_pair.update(zip(e.tolist(), st.tolist()))
+    name, seeds, base_tag, checkpoint, tuned_tag = SETS[2][:5]
+    start, base, tuned = load(seeds, base_tag, checkpoint, tuned_tag)
+    demo = np.concatenate([record(BASE, base_tag, seed)[0] for seed in seeds])
+    shared = np.array([d in earlier_demo for d in demo.tolist()])
+    same = sum((d, t) in earlier_pair for d, t in zip(demo.tolist(), start.tolist()))
+    lost, w = base & ~tuned, inside(start)
+    print('全新那批与更早评测共用示范的局（事后敏感性分析）')
+    print(f'  1,000 局里示范也出现在更早评测中的 {int(shared.sum())} 局，其中起点也相同的 {same} 局；1,000 局对应 {len(set(zip(demo.tolist(), start.tolist())))} 个不同的（示范，起点）组合')
+    for label, keep in (('全部', np.ones(len(start), bool)), ('去掉共用示范的局', ~shared)):
+        a, b, c, d = int((lost & w & keep).sum()), int((w & keep).sum()), int((lost & ~w & keep).sum()), int((~w & keep).sum())
+        print(f'  {label}（{int(keep.sum())} 局）: 窗口内丢 {a}/{b}（{100 * a / b:.2f}%）  窗口外丢 {c}/{d}（{100 * c / d:.2f}%）  风险差 {100 * (a / b - c / d):+.2f} 个百分点  费希尔精确检验 p={fisher(a, b - a, c, d - c)}')
+
 
 if __name__ == '__main__':
     main()

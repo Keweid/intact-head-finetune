@@ -1,0 +1,10 @@
+- solver=direct
+- policy=c2x2_nr_u2000/weights_epoch_1.pt
+- seed=205
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=runs/c2x2_nr/pusht_direct_s205.txt
+- solver.device=cpu

@@ -1,0 +1,170 @@
+21:45:32 | INFO  | __init__.py | JAX version 0.6.2 available.
+21:45:34 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+[2026-12-20 21:45:34,344][absl][INFO] - MUJOCO_GL=glfw, attempting to import specified OpenGL backend.
+[2026-12-20 21:45:34,519][absl][INFO] - MuJoCo library version is: 3.8.1
+objc[88506]: Class SDL_RumbleMotor is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4d40) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511cc9c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDL_RumbleContext is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4d90) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511cca18). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDLApplication is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4890) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511cca68). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDLAppDelegate is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf48e0) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccab8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDLTranslatorResponder is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4958) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccb30). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDLMessageBoxPresenter is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4980) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccb58). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDL_cocoametalview is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf49d0) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccba8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDLOpenGLContext is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4a20) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccbf8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDL_ShapeData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4a98) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccc70). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDL_CocoaClosure is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4ae8) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511cccc0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDL_VideoData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4b38) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccd10). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDL_WindowData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4b88) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccd60). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDLWindow is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4bb0) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccd88). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class Cocoa_WindowListener is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4bd8) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccdb0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class SDLView is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4c50) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511cce28). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class METAL_RenderData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4cc8) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccea0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[88506]: Class METAL_TextureData is implemented in both $VENV/lib/python3.10/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x13caf4d18) and $VENV/lib/python3.10/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x1511ccef0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+$VENV/lib/python3.10/site-packages/gymnasium/envs/registration.py:728: UserWarning: [33mWARN: The environment is being initialised with render_mode='rgb_array' that is not in the possible render_modes ([]).[0m
+  logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+[2026-12-20 21:45:57,600][root][INFO] - Cached 'action' from '$STUDY_DATA/datasets/ogbench/cube_single_expert.h5'
+21:45:57 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+Context leak detected, CoreAnalytics returned false
+Context leak detected, CoreAnalytics returned false
+Context leak detected, CoreAnalytics returned false
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+$VENV/lib/python3.10/site-packages/lance/__init__.py:298: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.
+  warnings.warn(
+$VENV/lib/python3.10/site-packages/lancedb/__init__.py:294: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn instead.
+  warnings.warn(
+1760000 valid starting points found for evaluation.
+[   3505   24954   34877   40683   47386  137309  138187  140147  153649
+  165257  202154  212868  213558  230558  230805  256573  259036  284301
+  294551  294975  316509  322290  328386  344152  352325  370656  379060
+  387021  390891  398958  405432  423758  428429  429827  449357  506731
+  509037  515993  529527  545779  568641  612119  620456  637014  663219
+  665639  665872  677205  680234  702119  709964  758238  843115  900611
+  902829  911867  939885  955469 1079920 1091516 1097308 1143662 1155673
+ 1189800 1196355 1200046 1203953 1246169 1320990 1335858 1397354 1409035
+ 1448011 1521845 1539514 1565711 1567124 1586462 1613281 1639621 1656686
+ 1656939 1684257 1694197 1709561 1741491 1755479 1759698 1773281 1780723
+ 1862299 1876964 1890434 1924896 1925915 1947110 1948604 1974443 1986454
+ 2008490]
+EVAL_ACTION_HISTORY={"current_dataset_row_action_used": false, "initial_rows": "rows[t-slots:t]", "mode": "expert_continuation", "online_update": "shift in executed primitive actions", "padding": "raw-zero left padding only before episode start", "slots": 5, "target_action_visible": false}
+{'success_rate': 100.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True]), 'seeds': None, 'solver_timing': {'candidate_action_sequences_sum': 0.0, 'candidate_action_sequences_mean': 0.0, 'candidate_action_steps_sum': 0.0, 'candidate_action_steps_mean': 0.0, 'candidate_sequences_sum': 0.0, 'candidate_sequences_mean': 0.0, 'configured_candidate_action_steps_per_solve_sum': 0.0, 'configured_candidate_action_steps_per_solve_mean': 0.0, 'configured_candidate_sequences_per_solve_sum': 0.0, 'configured_candidate_sequences_per_solve_mean': 0.0, 'final_mean_rescored_sequences_sum': 0.0, 'final_mean_rescored_sequences_mean': 0.0, 'forward_calls_sum': 5.0, 'forward_calls_mean': 5.0, 'get_cost_calls_sum': 0.0, 'get_cost_calls_mean': 0.0, 'intent_norm_sum': 14.017046928405762, 'intent_norm_mean': 14.017046928405762, 'solve_time_sum': 1.0098697920329869, 'solve_time_mean': 1.0098697920329869, 'terminal_latent_error_sum': 2.6146154403686523, 'terminal_latent_error_mean': 2.6146154403686523, 'num_solves': 1.0}, 'eval_total_time': 41.91411876678467, 'cem_time_per_step': 1.0098697920329869, 'cem_time_per_episode': 0.010098697920329868, 'get_cost_calls': 0.0, 'candidate_action_sequences': 0.0, 'candidate_action_steps': 0.0, 'configured_candidate_sequences_per_solve': 0.0, 'configured_candidate_action_steps_per_solve': 0.0, 'final_mean_rescored_sequences': 0.0}

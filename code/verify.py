@@ -246,6 +246,9 @@ def check_sidecars():
             ('ft_fixed_u2000', 'ft_fixed_rh1', 'base_rh1', 'pusht_expert_train'),
             ('ft_tworoom_s0_u2000', 'tworoom_ft_s0', 'tworoom_base_s0', 'tworoom'),
             ('ftroll_pusht_u2000', 'ftroll_pusht', 'base_rh5', 'pusht_expert_train'),
+            # 确认题目上的 2×2（2026-12-20，第三份外部评审之后补做）
+            ('c2x2_n_u2000', 'c2x2_n', 'base_rh5', 'pusht_expert_train'),
+            ('c2x2_nr_u2000', 'c2x2_nr', 'base_rh5', 'pusht_expert_train'),
             ('ftroll_tworoom_u2000', 'ftroll_tworoom', 'tworoom_base_s0', 'tworoom'),
             ('cubefix_roll_u2000', 'cubefix_roll', 'cube_base_s0', 'ogbench/cube_single_expert'),
             ('cubefix_w025_u2000', 'cubefix_w025', 'cube_base_dev', 'ogbench/cube_single_expert'),
@@ -308,6 +311,13 @@ def check_review():
     b = json.loads((CKPT / 'ft_align_u2000' / 'train_log.json').read_text())['args']
     differ = sorted(k for k in set(a) | set(b) if a.get(k) != b.get(k))
     show(differ == ['align', 'name'] and b['align'] is True, f'ft_align 与 ft_fixed 的微调设置只差: {differ}')
+    # 确认题目上的 2×2：四个格子的微调设置只差损失权重（两个新格子的训练记录多一个没有用到的 holdout_episodes 选项）
+    cells = {name: json.loads((CKPT / f'{name}_u2000' / 'train_log.json').read_text())['args'] for name in ('c2x2_n', 'c2x2_nr', 'ft_fixed', 'ftroll_pusht')}
+    weights = {name: (c['w_native'], c['w_roll'], c['w_plan']) for name, c in cells.items()}
+    same = all(sorted(k for k in set(c) | set(a) if c.get(k) != a.get(k) and k not in ('name', 'w_roll', 'w_plan', 'holdout_episodes')) == [] for c in cells.values())
+    show(same and weights == {'c2x2_n': (1.0, 0.0, 0.0), 'c2x2_nr': (1.0, 1.0, 0.0), 'ft_fixed': (1.0, 0.0, 1.0), 'ftroll_pusht': (1.0, 1.0, 1.0)}
+         and all(c.get('holdout_episodes') is None for c in cells.values()),
+         f'确认题目 2×2 的四个动作头：除名称和损失权重外设置相同={same}；权重（原生, 展开模仿, 终点）{weights}')
     for main in ('cubeconf_main_u2000', 'cubeconf_roll_u2000'):
         args = json.loads((CKPT / main / 'train_log.json').read_text())['args']
         show(set(range(300, 310)) <= set(args['holdout_seeds']) and args['seed'] == 0 and args['updates'] == 2000,
@@ -342,14 +352,17 @@ def check_offline():
         seeds = {int(x) for x in seeds.split(',')}
         heads = re.findall(r'^  (\S+_u\d+): 均值', body, flags=re.M)
         bad = [h for h in heads if not seeds <= holdout(h)]
-        show(heads and not bad, f'表 10，{dataset}: {int(demos)} 条留出示范（{len(seeds)} 个评测种子），被测动作头 {heads}，其中微调时没有全部排除这些种子的: {bad or "无"}')
+        show(heads and not bad, f'论文表 12，{dataset}: {int(demos)} 条留出示范（{len(seeds)} 个评测种子），被测动作头 {heads}，其中微调时没有全部排除这些种子的: {bad or "无"}')
     import cube_sens
     name = re.search(r'微调模型 (\S+)', (RUNS / 'ft_logs' / 'cube_sens.log').read_text()).group(1)
     show(set(cube_sens.HOLD) <= holdout(name), f'Cube 敏感度测量: {len(cube_sens.HOLD)} 个留出种子都在 {name} 的排除名单里')
-    import cube_diag
-    first = set(cube_diag.HOLD) - holdout('ft_cube_s0_u2000')
-    print(f'      已知问题（论文附录第 vii 条）: 最早的 Cube 诊断 cube_diag.py 用了 {len(cube_diag.HOLD)} 个留出种子，'
-          f'其中 {len(first)} 个（{min(first)} 到 {max(first)}）不在 ft_cube_s0 的排除名单里；数据集已删，未重算；cubefix_ref 不受影响={set(cube_diag.HOLD) <= holdout("cubefix_ref_u2000")}')
+    # 两项 Cube 离线测量（最早的诊断、夹爪欠闭合统计）在 2026-12-20 改为只用各个被测动作头共同排除的示范，这里核对日志里写明的种子
+    for log, what in (('cube_diag_common.log', 'Cube 最早的诊断（cube_diag.py）'), ('cube_gripper.log', 'Cube 夹爪欠闭合统计（cube_gripper.py，论文表 11）')):
+        body = (RUNS / 'ft_logs' / log).read_text()
+        seeds = set(json.loads(re.search(r'共同排除的评测种子: (\[[^\]]*\])', body).group(1)))
+        heads = sorted(set(re.findall(r'^ +(\S+_u\d+) ', body, flags=re.M)))
+        bad = [h for h in heads if not seeds <= holdout(h)]
+        show(heads and seeds and not bad, f'{what}: 用 {len(seeds)} 个评测种子抽到的留出示范，被测动作头 {heads}，其中微调时没有全部排除这些种子的: {bad or "无"}')
     import cube_window
     for label, seeds, base_tag, checkpoint, tuned_tag, *_ in cube_window.SETS:
         same = 0

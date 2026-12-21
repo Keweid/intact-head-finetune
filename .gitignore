@@ -1,7 +1,10 @@
 # large or third-party artefacts: fetched or rebuilt, never committed
 heads/*.safetensors
+heads_dimtrust/*.safetensors
 release_assets/
 data/checkpoints/*/weights_epoch_1.pt
+data/pilot_checkpoints/*/weights_epoch_1.pt
+data/pilot_checkpoints/intact_goal_cube_s0_p77_v1
 data/datasets
 data/latents
 data/downloads/leplanner/

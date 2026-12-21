@@ -69,7 +69,7 @@ def table(title, cells):
 
 def main():
     official = lambda tag: [[RUNS / tag / f'trace_s{s}.npz' for s in CONFIRM]]
-    table('官方评测确认集，三个底座 × 1,000 局，论文表 2 的动作头', {
+    table('官方评测确认集，三个底座 × 1,000 局，论文表 1 的动作头', {
         '原始': [official(t)[0] for t in ('base_rh5', 'base_s42', 'base_s3072')],
         '微调后': [official(t)[0] for t in ('ft_confirm', 'ft_s42', 'ft_s3072')]})
     table('官方评测确认集，底座种子 0，1,000 局，与带搜索比较', {

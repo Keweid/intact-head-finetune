@@ -1,0 +1,10 @@
+- solver=direct
+- policy=dimA_uniform_f1_u2000/weights_epoch_1.pt
+- seed=408
+- eval.num_eval=100
+- eval.protocol=official
+- eval.inference_mode=direct
+- cache_dir=$STUDY_DATA
+- sdpa_backend=math
+- output.filename=pilot_runs/dimA_uniform_f1/cube_direct_s408.txt
+- solver.device=cpu

@@ -1,0 +1,194 @@
+{
+  "format": 1,
+  "head_prefix": "intent_actor.",
+  "weights_file": "weights_epoch_1.pt",
+  "bases": {
+    "intact_goal_cube_s0_p77_v1": {
+      "file_sha256": "89d078c6cfa95c9a91f878cb3ffe2451bedfb10c4ad545b1bf7504efa5a602b4",
+      "state_sha256": "99df82cca8fb48e0826e9597471192684df55406c433d47bb7ac2f6be9264edf"
+    }
+  },
+  "heads": {
+    "dimA_dataw_f0_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_dataw_f0_u2000.safetensors",
+      "head_file_sha256": "8f0c7e13656df88745de55c507c910fb18b3ae2dfe9e94be2fb90711e475a73c",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "6ff74a4a16c329f0bb62d2284f1d7972402298e1567f0a6bfb081dd2d0722954",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "4a703382c9e4cdfffb6e1d1d0e2ba0c01cad8ffc6ba451083ad1cf9c9882bb80"
+    },
+    "dimA_dataw_f1_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_dataw_f1_u2000.safetensors",
+      "head_file_sha256": "de32e6cc75214f70c9b55dc60365ad380cca5609cd63f473ea91c9b08b2ceaae",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "1469db6d98aa6f4c0c60a5c36db300af07020ca7958a413b9e0d149332813922",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "2c4fbc33da0e22d792e64f03624b40535429c55fda181d42ede1f88b82d67756"
+    },
+    "dimA_dataw_f2_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_dataw_f2_u2000.safetensors",
+      "head_file_sha256": "d9929222968cbcafb4e424fa361e1a75ec919a9dad91f1a7bab02c3a8ef4886e",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "0384d9cb184787fba4003d7f9f91e3be1d350821932257d34eb5dc962cc96d1e",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "a0335b9c98b8a344f3c630118d64f4829e2eb917d089b5bcd9bb67ab066b1ade"
+    },
+    "dimA_hand_f0_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_hand_f0_u2000.safetensors",
+      "head_file_sha256": "815022386df0d6d054220336adfa038ec3c01863df03f65b9577a6208f4baea3",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "8de41a536ef70d20e53c40a3c753d5aaa59f1c051422cca0e9db6370949e4292",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "e9eb975402317b6c533e2c6715c22abdadadacbfe03c464c2d1c6b1ffd99144e"
+    },
+    "dimA_hand_f1_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_hand_f1_u2000.safetensors",
+      "head_file_sha256": "dc8b502ee45e404ed714f07c7dc8730447298e65e5e5f0e13324d6c2e8911431",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "76809dccc68bb1f495485be12fb094d849eca9a87fba268ad57eaa6c7bc017fc",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "fd6f401d39c23c7bf266bf44553cac0bcd8c558b6d586690c430c5326dc2cb19"
+    },
+    "dimA_hand_f2_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_hand_f2_u2000.safetensors",
+      "head_file_sha256": "cc2f95c5548244899c1eb435a762e3aa3491a7d776903b2a91320aa153c22b38",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "e12a0a7ca512dfa72af34ec16c8f5ac8381698407acec3d6f4146f419eb41147",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "e43170000d859c90424c6853cf25c5cb3b6faf03584ad9c71bca643e105773b4"
+    },
+    "dimA_main_f0_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_main_f0_u2000.safetensors",
+      "head_file_sha256": "efad1a5abc9782d4988e5405c8b023308582b47ce4265d1dab09e0bb9e75406b",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "5a6a18598ba9e1a55870ed8206cfe42a1f0dcd4daf06269260424e1f509c20f2",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "caa9b038d50190999af0d84e69dae5878799e0f972c271c2342fb5531def677a"
+    },
+    "dimA_main_f1_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_main_f1_u2000.safetensors",
+      "head_file_sha256": "197539425520daeae88e3d9d6268259ad9c9783dda747f2db127a54ea82d157c",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "df7a435241e5b66becb0bd4ce95c01f96b2b2d66c8cc5180173115566a4ec6b3",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "4a63b9bf894bac59dfe3c3e1ee6709c26c15b1848315c171645c75c2d7f67f1f"
+    },
+    "dimA_main_f2_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_main_f2_u2000.safetensors",
+      "head_file_sha256": "5060b813c55f65faf9b15106ef7559b838cbafe67299daf77db215df17d7c804",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "b93dfe77c7db9f0afc66eb4b107a9add46b24bde1734ac481bdaf2ebc0785ebe",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "231c9b7103ee8b75f2567c180f55856f53d077fc559821f4148b0c25521f56bc"
+    },
+    "dimA_mirror_f0_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_mirror_f0_u2000.safetensors",
+      "head_file_sha256": "5afa174b9be4f60e49c0f73513dd6153d22b7d34f8c461507ad7c2e3e54ef836",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "d1e227cb5208bded22314ad98850abbfc6bba203776a3ee360ae73b3ed8a283e",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "2e3acf3f287568d1d9ba900ce603b8442d8842eb5107ec62f2c2fee47eab7be7"
+    },
+    "dimA_mirror_f1_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_mirror_f1_u2000.safetensors",
+      "head_file_sha256": "1b995748d4f714ac4a7673a0a6f3e3ce64267d1163a1f57d5aa3bfa6ccd7b467",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "6ecc31a5df72f7b7265efc5f273e9e7c69ae66923834def048f6562e646d9ade",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "397457499112feefda078a1e18aa7ea3a8e04d9f242380c9ab0203b344d6b31e"
+    },
+    "dimA_mirror_f2_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_mirror_f2_u2000.safetensors",
+      "head_file_sha256": "2cbfa52add14f26024c70884121ba99c565fba17ecf3c78d0493574fc3c3ced2",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "2f76a9202fbd49bcf36204be1091da41c2122ff12119769b0f960690e25bf4d0",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "49fa274aaa0bb79ad9760373ceff1a6ad4ef58a531658453a87af1efb5af2b71"
+    },
+    "dimA_rule_f0_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_rule_f0_u2000.safetensors",
+      "head_file_sha256": "8f35f17c0897e272c5e3ee947630b8e9345f4ca50feb054f97c1abd019255e9c",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "2f191ac98a50236d0441fbde7d9f9578a377ed146702067f850aa3e5238151a9",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "585772eb1d88ca8144df36347a915746ace30271398d375c4d79c61130430305"
+    },
+    "dimA_rule_f1_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_rule_f1_u2000.safetensors",
+      "head_file_sha256": "51d5b8c7ffc3ad201d1245964f95ad7dda6eb47ce20b2ec83ffea91c5d4cac64",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "b91c7b83c7778740d491a4e611e5498b7533511ddd1541202f39b210bb3c4116",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "4f07e0525218d75c1ae80a8722de0653e33e791ffccc9c3a4a4bf5525c77358f"
+    },
+    "dimA_rule_f2_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_rule_f2_u2000.safetensors",
+      "head_file_sha256": "db65fb0bdceb30feadbe8f5ae32fbc228249a19335815a5e28d700cfe64434df",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "e1cc0f6397d8c44a80423b58c13902882828af6143020e6946c2b149f1b3ed08",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "a8450bc39f8dd6d254d2f2d13724eb3a7c4db1231d9cec2edc170fb8a3bb5120"
+    },
+    "dimA_uniform_f0_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_uniform_f0_u2000.safetensors",
+      "head_file_sha256": "fd5265b3ffa776b6c41b992ca854d31cbf23d9f210300d4cb5f3439e68f0a98a",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "518bf254043fe60106e6e519e8fbeebf93fc3010a4218bce41360f272294f6b5",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "10551de8245d1d208fd6c3626acbb02c002d634d4c39c80767c304c17c444cd8"
+    },
+    "dimA_uniform_f1_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_uniform_f1_u2000.safetensors",
+      "head_file_sha256": "796374c420567703580a94ecf9f056a564f86956943d97c9535ec865d7cb9933",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "d37a03572fe7e8a89866debd6fafa25df9f9b2e300ffa1a61e75712040366438",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "6b80e259ec4c774dd30795b054af1e7d4287cbb0f4e0698cada2e49290a73795"
+    },
+    "dimA_uniform_f2_u2000": {
+      "base": "intact_goal_cube_s0_p77_v1",
+      "head_file": "dimA_uniform_f2_u2000.safetensors",
+      "head_file_sha256": "9abad0c2d448fc9770a3211e2cf3903bb9b99869234852976224f354942674b3",
+      "head_tensors": 14,
+      "head_tensors_changed": 14,
+      "full_file_sha256": "8d28908156636f4a7cb9004cd9b1436fdfd3d02bf085e0d914140021f4b75bbb",
+      "full_file_bytes": 84114624,
+      "full_state_sha256": "e930b15665022a30441b91d555c7fe48592a6aa1ae972a769b41c5e26d4d7bf4"
+    }
+  },
+  "torch_version": "2.6.0"
+}

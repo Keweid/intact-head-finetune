@@ -1,36 +1,36 @@
-$ python code/compare.py base_rh5 ft_confirm 200 201 202 203 204 205 206 207 208 209   # PushT confirmation (Section 5.2)
+$ python code/compare.py base_rh5 ft_confirm 200 201 202 203 204 205 206 207 208 209   # PushT confirmation on the seed-0 model (Section 3)
 base_rh5 88.8%  →  ft_confirm 92.5%   差 +3.7 点 [95% +2.1, +5.3]   1000 局   由败转胜 52  由胜转败 15
   各种子: 200:90→95 201:85→90 202:88→93 203:80→90 204:92→92 205:87→92 206:92→93 207:93→94 208:90→94 209:91→92
 
-$ python code/compare.py guarded_base ft_confirm 200 201 202 203 204 205 206 207 208 209   # fine-tuned zero-search vs. original + Guarded A (Table 4)
+$ python code/compare.py guarded_base ft_confirm 200 201 202 203 204 205 206 207 208 209   # fine-tuned without search vs. original + Guarded A (Table 2, first row)
 guarded_base 93.4%  →  ft_confirm 92.5%   差 -0.9 点 [95% -2.4, +0.6]   1000 局   由败转胜 26  由胜转败 35
   各种子: 200:94→95 201:90→90 202:94→93 203:91→90 204:94→92 205:91→92 206:97→93 207:95→94 208:96→94 209:92→92
 
-$ python code/compare.py tworoom_base_s0 tworoom_ft_s0 200 201 202 203 204 205 206 207 208 209   # TwoRoom (Table 6)
+$ python code/compare.py tworoom_base_s0 tworoom_ft_s0 200 201 202 203 204 205 206 207 208 209   # TwoRoom (Table 1)
 tworoom_base_s0 97.2%  →  tworoom_ft_s0 99.7%   差 +2.5 点 [95% +1.5, +3.6]   1000 局   由败转胜 27  由胜转败 2
   各种子: 200:98→98 201:97→99 202:98→100 203:96→100 204:99→100 205:99→100 206:95→100 207:97→100 208:96→100 209:97→100
 
-$ python code/compare.py reacher_cal_base_s0 reacher_cal_ft_s0 200 201 202 203 204 205 206 207 208 209   # Reacher, calibrated rendering (Table 6)
+$ python code/compare.py reacher_cal_base_s0 reacher_cal_ft_s0 200 201 202 203 204 205 206 207 208 209   # Reacher, calibrated rendering (Table 1)
 reacher_cal_base_s0 98.7%  →  reacher_cal_ft_s0 99.2%   差 +0.5 点 [95% -0.1, +1.1]   1000 局   由败转胜 7  由胜转败 2
   各种子: 200:99→100 201:97→99 202:100→100 203:98→98 204:99→98 205:99→99 206:98→100 207:99→100 208:99→98 209:99→100
 
-$ python code/compare.py cube_base_s0 cube_ft_s0 200 201 202 203 204 205 206 207 208 209   # Cube, main objective (Table 6)
+$ python code/compare.py cube_base_s0 cube_ft_s0 200 201 202 203 204 205 206 207 208 209   # Cube, main objective (Tables 1 and 4)
 cube_base_s0 99.9%  →  cube_ft_s0 98.9%   差 -1.0 点 [95% -1.7, -0.4]   1000 局   由败转胜 0  由胜转败 10
   各种子: 200:100→100 201:100→99 202:100→99 203:100→99 204:100→96 205:100→99 206:99→99 207:100→100 208:100→99 209:100→99
 
-$ python code/compare.py cube_base_s0 cubefix_roll 200 201 202 203 204 205 206 207 208 209   # Cube, revised objective (Table 11)
+$ python code/compare.py cube_base_s0 cubefix_roll 200 201 202 203 204 205 206 207 208 209   # Cube, revised objective (Table 4)
 cube_base_s0 99.9%  →  cubefix_roll 99.9%   差 +0.0 点 [95% +0.0, +0.0]   1000 局   由败转胜 0  由胜转败 0
   各种子: 200:100→100 201:100→100 202:100→100 203:100→100 204:100→100 205:100→100 206:99→99 207:100→100 208:100→100 209:100→100
 
-$ python code/compare.py base_rh5 ftroll_pusht 200 201 202 203 204 205 206 207 208 209   # PushT, revised objective (Table 11)
+$ python code/compare.py base_rh5 ftroll_pusht 200 201 202 203 204 205 206 207 208 209   # PushT, revised objective (Section 6, Remedy; Table 3)
 base_rh5 88.8%  →  ftroll_pusht 91.8%   差 +3.0 点 [95% +1.5, +4.6]   1000 局   由败转胜 46  由胜转败 16
   各种子: 200:90→94 201:85→90 202:88→94 203:80→89 204:92→90 205:87→92 206:92→93 207:93→92 208:90→92 209:91→92
 
-$ python code/compare.py tworoom_base_s0 ftroll_tworoom 200 201 202 203 204 205 206 207 208 209   # TwoRoom, revised objective (Table 11)
+$ python code/compare.py tworoom_base_s0 ftroll_tworoom 200 201 202 203 204 205 206 207 208 209   # TwoRoom, revised objective (not tabulated in the paper)
 tworoom_base_s0 97.2%  →  ftroll_tworoom 100.0%   差 +2.8 点 [95% +1.8, +3.9]   1000 局   由败转胜 28  由胜转败 0
   各种子: 200:98→100 201:97→100 202:98→100 203:96→100 204:99→100 205:99→100 206:95→100 207:97→100 208:96→100 209:97→100
 
-$ python code/lp_compare.py   # Table 5
+$ python code/lp_compare.py   # LePlanner on the same episodes (Appendix C)
 == 评测种子 200 到 209，1,000 局（主要）
   原始 INTACT，5 段: 88.8%   每局规划 2 次  每次规划调用预测器 5 次  每局规划耗时 0.023 秒
   微调后，5 段: 92.5%   每局规划 2 次  每次规划调用预测器 5 次  每局规划耗时 0.015 秒
@@ -58,7 +58,7 @@ $ python code/lp_compare.py   # Table 5
   跨条件（只作描述）  微调后 5 段 减 LePlanner 1 段: -0.8 [-2.6, +1.1]  我们胜对方败 65  我们败对方胜 75
   附：每走 1 段重新规划时，微调后 减 原始 INTACT: +3.9 [+2.7, +5.2]
 
-$ python code/ftseeds.py   # fine-tuning seeds on the pre-specified 1,300 episodes (Section 5.3; Table 3 itself is confirm_only.py below)
+$ python code/ftseeds.py   # fine-tuning seeds on the pre-specified 1,300 episodes (Appendix B; Table 7 itself is confirm_only.py below)
 训练种子 0  原始 88.2%
   微调种子 0  ft_fixed: 92.1%  差 +3.9 [+2.5, +5.4]  由败转胜 70  由胜转败 19
   微调种子 1  ft_s0_r1: 91.5%  差 +3.4 [+2.1, +4.8]  由败转胜 64  由胜转败 20
@@ -77,12 +77,12 @@ $ python code/ftseeds.py   # fine-tuning seeds on the pre-specified 1,300 episod
 九次合并: 平均提升 +3.95 点  按局重抽 [+2.95, +4.95]  各底座平均 [3.69, 4.23, 3.92]
 判定: 六次新微调中区间下界大于 0 的有 6/6 次 → 对微调随机种子稳健
 
-$ python code/pool.py   # pooled intervals on 1,300 and on 1,000 episodes (Table 2)
+$ python code/pool.py   # pooled intervals on 1,300 and on 1,000 episodes (Table 1 and Appendix B)
 1,300 局（含三个官方评测种子）: 88.00% → 92.05%  差 +4.05  按局重抽 [+2.97, +5.13]  （当作独立时 [+3.23, +4.87]；底座间逐局差值的相关 0.27 到 0.42）
 1,000 局（只含评测种子 200 到 209）: 88.47% → 92.47%  差 +4.00  按局重抽 [+2.83, +5.20]  （当作独立时 [+3.13, +4.90]；底座间逐局差值的相关 0.28 到 0.43）
 确认性检验去掉与挑方案阶段共用示范的 66 局后: 934 局  88.65% → 92.51%  差 +3.85 [+2.25, +5.57]
 
-$ python code/align2x2.py   # action-history control (Section 8, Tables 13-14)
+$ python code/align2x2.py   # action-history control (Appendix C, Table 8)
 == 评测种子 200 到 209（主要），1000 局
   成功率  A=88.8%  B=89.3%  C=92.5%  D=93.2%  E=92.8%  F=93.3%
   B − A  对齐本身（原始权重）: 88.8% → 89.3%  差 +0.5 [-0.3, +1.3]  由败转胜 10  由胜转败 5
@@ -108,7 +108,7 @@ $ python code/align2x2.py   # action-history control (Section 8, Tables 13-14)
   ft_align_rh1 − base_rh1: 90.1% → 94.4%  差 +4.3 [+3.0, +5.7]  由败转胜 47  由胜转败 4
   ft_align_rh1 − ft_fixed_rh1: 94.0% → 94.4%  差 +0.4 [-0.3, +1.1]  由败转胜 8  由胜转败 4
 
-$ python code/cube_swap.py   # Cube fresh confirmation and channel-swap intervention (Section 7, Table 9)
+$ python code/cube_swap.py   # Cube: third episode set and channel-swap intervention (Section 6, Table 4, Appendix E)
 == 第一部分：全新确认（评测种子 300 到 309）
   cubeconf_main − 原始: 100.0% → 98.4%  差 -1.6 [-2.4, -0.9]  由败转胜 0  由胜转败 16
   cubeconf_roll − 原始: 100.0% → 100.0%  差 +0.0 [+0.0, +0.0]  由败转胜 0  由胜转败 0
@@ -151,7 +151,7 @@ $ python code/cube_swap.py   # Cube fresh confirmation and channel-swap interven
   I − C: 98.4% → 99.3%  差 +0.9 [+0.6, +1.2]  由败转胜 26  由胜转败 0
   C 相对 A 丢掉的 47 局里：R 成功 31 局，I 成功 26 局
 
-$ python code/cube_sens.py   # sensitivity of the imagined terminal loss to the gripper channel (Section 7.2, descriptive)
+$ python code/cube_sens.py   # sensitivity of the imagined terminal loss to each action channel (Section 6 and Appendix E, descriptive)
 留出示范 2822 条，片段 8192 个；闭合片段 2007 个（24.5%）；微调模型 cubeconf_main_u2000
 == 闭合片段（2007 个）
   终点损失对动作的平均梯度幅度（×1e3，标准化单位）: 第1维 11.172  第2维 15.411  第3维 39.495  第4维 1.365  第5维 3.082   夹爪 / 其余 4 维的平均 = 0.18
@@ -166,7 +166,7 @@ $ python code/cube_sens.py   # sensitivity of the imagined terminal loss to the 
   想象的终点损失: demo 0.1047  base 0.1934  tuned 0.0165  tuned_body_base_grip 0.0233  base_body_tuned_grip 0.1869
   微调使终点损失下降 0.1769；只换夹爪通道下降 0.0065（占 4%），只换其余 4 维下降 0.1701（占 96%）
 
-$ python code/term_vs_demo.py pusht_expert_train intact_goal_pusht_s0_p77_v1 ft_fixed_u2000 ftroll_pusht_u2000   # Table 10, PushT row
+$ python code/term_vs_demo.py pusht_expert_train intact_goal_pusht_s0_p77_v1 ft_fixed_u2000 ftroll_pusht_u2000   # Table 12, PushT row
 pusht_expert_train  留出示范 2160 条，片段 8192 个，原始检查点 intact_goal_pusht_s0_p77_v1
   留出种子（各被测动作头微调时排除名单的交集，共 23 个）: [0, 1, 42, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209]
   示范动作: 想象的终点误差 均值 0.0600  中位数 0.0284
@@ -174,7 +174,7 @@ pusht_expert_train  留出示范 2160 条，片段 8192 个，原始检查点 in
   ft_fixed_u2000: 均值 0.0668  中位数 0.0198  比示范更低的片段占 61.1%  与示范之比（均值） 1.11  动作误差 0.3291
   ftroll_pusht_u2000: 均值 0.0802  中位数 0.0242  比示范更低的片段占 54.6%  与示范之比（均值） 1.34  动作误差 0.2619
 
-$ python code/term_vs_demo.py tworoom intact_goal_tworoom_s0_p77_v1 ft_tworoom_s0_u2000 ftroll_tworoom_u2000   # Table 10, TwoRoom row (corrected; the earlier output is data/runs/ft_logs/term_vs_demo_before_fix.log)
+$ python code/term_vs_demo.py tworoom intact_goal_tworoom_s0_p77_v1 ft_tworoom_s0_u2000 ftroll_tworoom_u2000   # Table 12, TwoRoom row (corrected; the earlier output is data/runs/ft_logs/term_vs_demo_before_fix.log)
 tworoom  留出示范 1215 条，片段 8192 个，原始检查点 intact_goal_tworoom_s0_p77_v1
   留出种子（各被测动作头微调时排除名单的交集，共 13 个）: [0, 1, 42, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209]
   示范动作: 想象的终点误差 均值 0.2106  中位数 0.0975
@@ -182,7 +182,7 @@ tworoom  留出示范 1215 条，片段 8192 个，原始检查点 intact_goal_t
   ft_tworoom_s0_u2000: 均值 0.0413  中位数 0.0324  比示范更低的片段占 96.3%  与示范之比（均值） 0.20  动作误差 0.9761
   ftroll_tworoom_u2000: 均值 0.0429  中位数 0.0330  比示范更低的片段占 95.4%  与示范之比（均值） 0.20  动作误差 0.9358
 
-$ python code/confirm_only.py   # base models and fine-tuning seeds on the 1,000 confirmation episodes (Tables 2 and 3)
+$ python code/confirm_only.py   # base models and fine-tuning seeds on the 1,000 confirmation episodes (Tables 1 and 7)
 三个底座（各微调一次），确认集 1,000 局
   训练种子 0  ft_confirm: 88.8% → 92.5%  差 +3.7 [+2.1, +5.3]  由败转胜 52  由胜转败 15
   训练种子 42  ft_s42: 88.3% → 93.2%  差 +4.9 [+3.3, +6.5]  由败转胜 60  由胜转败 11
@@ -208,7 +208,7 @@ $ python code/confirm_only.py   # base models and fine-tuning seeds on the 1,000
   九次微调，去掉那 66 局后（934 局，907 条示范），按示范重抽: 平均提升 +3.97 [+2.85, +5.18]
   三个底座，去掉那 66 局后，按示范重抽: 平均提升 +4.07 [+2.87, +5.33]
 
-$ python code/first_plan.py   # when success occurs on PushT (Sections 5.2 and 5.6)
+$ python code/first_plan.py   # when success occurs on PushT (Section 4 and Appendix C)
 每 5 段重新规划（base_rh5 对 ft_confirm，1000 局）到第 N 步为止已成功的局数
   前  5 步: 原始  14  微调  15  差 +1
   前 10 步: 原始  45  微调  54  差 +9
@@ -233,7 +233,7 @@ $ python code/first_plan.py   # when success occurs on PushT (Sections 5.2 and 5
   前 30 步: 原始 864  微调 933  差 +69
   前 50 步: 原始 901  微调 940  差 +39
 
-$ python code/cube_window.py   # where the lost Cube episodes start (Section 7.3, Table 12)
+$ python code/cube_window.py   # where the lost Cube episodes start (Section 6, Table 4, Figure 4); the last block is the post hoc sensitivity check on seeds 300-309
 窗口的来历：最初那批 10 个丢局的起点步是 [7, 8, 8, 9, 10, 10, 96, 96, 98, 100] → 窗口 ((7, 10), (96, 100))（含两端）
 可用的起点步是第 0 到 175 步共 176 个，窗口占其中 9 个
 最初那批（评测种子 200 到 209，ft_cube_s0；窗口由它定）
@@ -258,8 +258,12 @@ $ python code/cube_window.py   # where the lost Cube episodes start (Section 7.3
   各起点步的 丢局/局数（只列出现过丢局的步）: 第7步 3/29  第8步 7/18  第9步 6/18  第10步 6/16  第11步 3/17  第12步 2/10  第95步 1/17  第96步 8/13  第97步 3/15  第98步 2/17  第99步 4/20  第100步 2/20
   全部 47 个丢局的起点都在第 7 到 12 步或第 95 到 100 步: 这 12 个起点步上丢 47/210（22.4%），其余 2790 局丢 0
   （这个放宽的范围是看过三批之后才定的，只作描述；预先固定的是上面的窗口）
+全新那批与更早评测共用示范的局（事后敏感性分析）
+  1,000 局里示范也出现在更早评测中的 202 局，其中起点也相同的 0 局；1,000 局对应 999 个不同的（示范，起点）组合
+  全部（1000 局）: 窗口内丢 13/57（22.81%）  窗口外丢 3/943（0.32%）  风险差 +22.49 个百分点  费希尔精确检验 p=8.1e-15
+  去掉共用示范的局（798 局）: 窗口内丢 11/48（22.92%）  窗口外丢 2/750（0.27%）  风险差 +22.65 个百分点  费希尔精确检验 p=8.3e-13
 
-$ python code/clear_compare.py   # PushT under CLEAR-LeWM v0.8 (Sections 9.1 and 9.4; Tables 15, 16 and 20; controls and repeatability in Appendix C)
+$ python code/clear_compare.py   # PushT under CLEAR-LeWM v0.8 (Sections 3 and 4; Tables 1, 2 and 9; controls and repeatability in Appendix D)
 == 被评测的动作头没有见过题目所在的示范 ==
   clear_s0: 底座 intact_goal_pusht_s0_p77_v1，原生 1、终点 1、模仿 0，2000 步，微调种子 0；按编号排除 2287 条示范，清单用到的 2287 条中未排除的有 0 条；另排除 23 个官方评测种子抽到的示范
   clear_s42: 底座 intact_goal_pusht_s42_p77_v1，原生 1、终点 1、模仿 0，2000 步，微调种子 0；按编号排除 2287 条示范，清单用到的 2287 条中未排除的有 0 条；另排除 23 个官方评测种子抽到的示范
@@ -347,8 +351,8 @@ $ python code/clear_compare.py   # PushT under CLEAR-LeWM v0.8 (Sections 9.1 and
 
 所有 CLEAR 结果的逐题成败合并后的校验和: 703274a9f7dfa2d4（598 份结果）
 
-$ python code/clear_split.py   # the official success test split into block and pusher, post hoc (Section 9.3, Table 15)
-== 官方评测确认集，三个底座 × 1,000 局，论文表 2 的动作头 ==
+$ python code/clear_split.py   # the official success test split into block and pusher, post hoc (Section 4)
+== 官方评测确认集，三个底座 × 1,000 局，论文表 1 的动作头 ==
   官方判定（推杆和 T 块一起算）: 原始 88.5；微调后 92.5（+4.00 [+2.83, +5.20]，转胜 160、转败 40）
   只看 T 块（20 像素 / 20 度）: 原始 93.1；微调后 94.5（+1.47 [+0.77, +2.23]，转胜 66、转败 22）
   只看推杆（20 像素）: 原始 96.4；微调后 98.8（+2.40 [+1.63, +3.20]，转胜 83、转败 11）
@@ -371,7 +375,7 @@ $ python code/clear_split.py   # the official success test split into block and 
   原始加搜索失败 266 局: T 块曾到位 125，T 块从未到位 141；预算结束时 T 块在位而推杆不在位 39
   微调加搜索失败 175 局: T 块曾到位 66，T 块从未到位 109；预算结束时 T 块在位而推杆不在位 23
 
-$ python code/clear_ladder.py   # block-only test tightened step by step on the Strict-tier trajectories, post hoc (Table 21)
+$ python code/clear_ladder.py   # block-only test tightened step by step on the Strict-tier trajectories, post hoc (Appendix D)
 == 第一遍：严格档的 1,300 题 × 三个底座，同一批轨迹，判定逐级收紧 ==
   只看 T 块，20 像素 / 20 度，到过一次         原始  90.0 → 微调后  91.0   差 +1.00 [+0.18, +1.82]   由败转胜 117，由胜转败 78
   只看 T 块，10 像素 / 20 度，到过一次         原始  83.2 → 微调后  84.3   差 +1.18 [+0.18, +2.21]   由败转胜 172，由胜转败 126
@@ -387,7 +391,7 @@ $ python code/clear_ladder.py   # block-only test tightened step by step on the 
   只看 T 块，10 像素 / 10 度，保持 2 步       原始  79.1 → 微调后  80.9   差 +1.77 [+0.56, +2.97]   由败转胜 228，由胜转败 159
   只看 T 块，10 像素 / 10 度，保持 3 步（即严格档） 原始  77.6 → 微调后  78.7   差 +1.08 [-0.10, +2.26]   由败转胜 217，由胜转败 175
 
-$ CLEAR_ROOT=<CLEAR-LeWM checkout at commit ea27f4d6> python code/clear_cube_compare.py   # Cube under CLEAR-LeWM v0.8 (Section 9.5, Table 22)
+$ CLEAR_ROOT=<CLEAR-LeWM checkout at commit ea27f4d6> python code/clear_cube_compare.py   # Cube under CLEAR-LeWM v0.8 (Section 6, Table 4, Appendix E)
 == 本机环境核对：随机策略对 CLEAR 仓库的参考结果 ==
   moderate 种子 0: 参考 10，本机 10，逐局一致 100 / 100，清单相同 True
   moderate 种子 1: 参考 22，本机 22，逐局一致 100 / 100，清单相同 True
@@ -456,7 +460,7 @@ $ CLEAR_ROOT=<CLEAR-LeWM checkout at commit ea27f4d6> python code/clear_cube_com
 
 所有 Cube 的 CLEAR 结果逐题成败合并后的校验和: 0fd2b92eb3278d55（102 份结果）
 
-$ python code/sadl_compare.py   # INTACT models released with SADL (Section 9.2; Tables 15, 16 and 23); needs the PushT dataset under $STUDY_DATA/datasets
+$ python code/sadl_compare.py   # INTACT models released with SADL (Sections 3 and 4; Tables 1 and 2; Appendix D); needs the PushT dataset under $STUDY_DATA/datasets
 == 第一关：本机复现 SADL 公布的原始成绩（不搜索；评测种子 0、1、42，各 100 局）==
   底座 3072: 本机 256 / 300，公布 256 / 300，相差 +0 局 → 通过
   底座 3073: 本机 255 / 300，公布 254 / 300，相差 +1 局 → 通过
